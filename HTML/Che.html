@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chè</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="javascrip.js" type="text/javascrip"></script>
+    <script src="../HTML/javascrip.js"></script>
+    <link rel="shortcut icon" type="image/png" href="../img/logWeb3.png"/>
+    <style>
+        .menu{
+            text-decoration: none;
+        }
+        .tdimension14 {
+            width: 300px;
+            height: 300px;
+            margin: 20px auto 40px auto;
+            perspective: 1000px;
+        }
+        .tdimension14 a {
+            display: block;
+            width: 100%;
+            height: 100%;
+            background: url("../img/nuocepcarot.jpg");
+            background-size: cover;
+            transform-style: preserve-3d;
+            transform: rotateX(70deg);
+            transition: all 0.8s;
+            -webkit-transition: all 0.8s;
+            -moz-transition: all 0.8s;
+            -ms-transition: all 0.8s;
+            -o-transition: all 0.8s;
+        }
+        .tdimension14:hover a {
+            transform: rotateX(20deg);  
+        } 
+        .tdimension14 a:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 40px;
+            background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1));    
+            transform: rotateX(90deg);
+            transform-origin: bottom;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <nav id="nav1" class="fixed-top">
+        <div class="container-fluid" >       
+            <div class="row">
+                <ul class="nav justify-content-center menu w-100">
+                    <li class="nav-item"><a class="nav-link" href="../HTML/Trang_Chu.html" >Home</a></li>
+                    <li class="nav-item m-0">
+                        <div class="" id="menu">
+                            <ul>
+                                <li><a class="nav-link" href="../HTML/congthuc.html" style="background-color: #303030; border-radius: 10px 0px 10px 0px">Recipes</a>
+                                    <ul class="sub-menu ms-0" style="width: 180px; padding: 0px; text-align: left; background-color: #171615; border-radius: 0px 0px 10px 10px; box-shadow: -6px 6px 4px rgb(75, 70, 70)">
+                                        <li><a href="../HTML/Banh_ngot_truyen_thong.html">Bánh Ngọt</a></li>
+                                        <li><a href="../HTML/Breakfast.html">Breakfast</a></li>
+                                        <li><a href="../HTML/Mon_chinh.html">Món Chính</a></li>
+                                        <li><a href="../HTML/Mon_trang_mieng.html">Tráng Miệng</a></li>
+                                        <li><a href="../HTML/Do_uong.html">Đồ Uống</a></li>
+                                        <li><a href="../HTML/Che.html">Chè</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/log.html">Log</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/login.html">Log in</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/Site_map.html">Sitemap</a></li>
+                    <li class="nav-item mt-2" style="display: inline-block"><input id="search" type="search" placeholder="Searching..." onkeyup="timkiem()"> <a href="#search"><i class="fa-solid fa-magnifying-glass text-white"></i></a>
+                        <ul id="myMenu" class="sub-menu ms-0">
+        
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="" onclick="hienthigiohang(event)"><i id="gio" class="fa-solid fa-bag-shopping"></i></a></li>
+                </ul>
+        </div>               
+        </div>
+    </nav>
+
+    
+
+    <div class="container-sm " style="font-family: cursive; margin-top: 80px;">
+        <div class="row">
+            <div class="col-lg-8" >
+                <h2 style="background-color: #171615; color: white; width: 100%; border-radius: 10px 0px 10px 0px; font-family: 'Courier New', Courier, monospace; font-weight: bold">CÁC MÓN CHÈ</h2>
+            </div>
+        </div>
+        <div class="row ">
+            <div class="col-lg-8">
+                <section>
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Chè_bà_ba1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè bà ba</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè bà ba là món chè truyền thống của miền Nam Việt Nam, được yêu thích bởi hương vị thanh mát, ngọt dịu và sự kết hợp hài hòa... </p>
+                                    <a href="./CheBaBa.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chebuoi.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè bưởi</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè bưởi là món chè thanh mát, độc đáo với vị ngọt thanh từ cùi bưởi, vị béo ngậy từ nước cốt dừa và bùi bùi từ đậu xanh. Món chè này có 
+                                        ...</p>
+                                    <a href="./CheBuoi.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chetroinuoc.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè trôi nước</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè trôi nước là món ăn truyền thống của Việt Nam, thường được nấu vào dịp Tết Hàn Thực (mùng 3 tháng 3 âm lịch) và Tết Đoan Ngọ...</p>
+                                    <a href="./Chetroinuoc.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chethai.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè thái</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè Thái là món chè được nhiều người yêu thích bởi hương vị thơm ngon, mát lạnh và cách chế biến đơn giản. Món chè này được làm từ...</p>
+                                    <a href="./Chethai.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Chebanhlot.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè bánh lọt</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè bánh lọt là món chè dân dã nhưng vô cùng hấp dẫn, quen thuộc trong những ngày hè nóng bức ở Việt Nam. Món chè này có hương vị thanh
+                                        ...</p>
+                                    <a href="./CheBanhLot.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Chemeden.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè mè đen</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè mè đen là món chè dân dã nhưng vô cùng bổ dưỡng và quen thuộc trong những ngày hè nóng bức ở Việt Nam. Món chè này có hương vị thanh mát
+                                        ...</p>
+                                    <a href="./CheMeDen.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/CheKhucBach.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè khúc bạch</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè Khúc Bạch là món tráng miệng nổi tiếng của Việt Nam với hương vị thanh mát, béo ngậy, kết hợp cùng trái cây tươi ngon, tạo nên sự hòa quyện hoàn hảo
+                                        ...</p>
+                                    <a href="./CheKhucBach.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chexoai.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè xoài nếp lá cẩm</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè Xoài Nếp Cẩm là món chè độc đáo, kết hợp vị ngọt thanh của xoài, dẻo thơm của nếp cẩm và béo ngậy của nước cốt dừa, tạo nên hương vị hài hòa
+                                        ...</p>
+                                    <a href="./CheXoaiNepCam.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        
+                        
+                    </div>
+                </section>
+            </div>
+
+
+            <div class="col-lg-4 " >
+                <aside>
+                    <div class="row">
+                        <div class="col">
+                       
+                            <div class="row justify-content-center ms-2" >
+                                <div class="col-md">
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class="row">
+                                                <div class="col-1"><i class="fa-solid fa-signal"></i></div>
+                                                <div class="col-8"><h4 style="font-family: 'Courier New', Courier, monospace"><b>AUTHOR</b></h4></div>
+                                                <div class="col-1"><i class="fa-brands fa-facebook-f"></i></div>
+                                                <div class="col-1"><i class="fa-solid fa-moon"></i></div>
+                                                <div class="col-1"><i class="fa-solid fa-battery-full"></i></div>
+                                                <center><hr style="width: 80px"></center>
+                                                
+                                            </div>
+
+                                            <div class="row">
+                                            <div class="hover01 column">
+                                                <div>
+                                                    <figure><img class="img-fluid" style="border-radius: 360px" src="../img/Author.jpg" alt=""></figure>
+                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="row text-center"><p>Căn Bếp nhà OSKITCHEN. Góc nhỏ mày mò chia sẻ công thức nấu ăn, làm bánh. Chia sẻ tình yêu gia đình, bếp, vườn, chụp ảnh,...</p></div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            <div class="row text-center mt-3">
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col">
+                                            <h4 style="font-family: 'Courier New', Courier, monospace"><b>LIÊN HỆ VỚI TÔI</b></h4>
+                                            <center><hr style="width: 80px"></center>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-3">
+                                        <div class="col">
+                                            <div class="row">
+                                                <div class="col-2"></div>
+                                                <div class="col-1 alh"><a href="https://www.facebook.com/login/" style="color: black"><i class="fa-brands fa-facebook-f"></i></a> </div>
+                                                <div class="col-1"></div>
+                                                <div class="col-1 alh"><a href="https://www.instagram.com/accounts/login/" style="color: black"><i class="fa-brands fa-instagram"></i></a></div>
+                                                <div class="col-1"></div>
+                                                <div class="col-1 alh"><a href="https://www.youtube.com/" style="color: black"><i class="fa-brands fa-youtube"></i></a> </div>
+                                                <div class="col-1"></div>
+                                                <div class="col-1 alh"><a href="mailto:sangc0020@gmail.com" style="color: black"><i class="fa-regular fa-envelope"></i></a> </div>
+                                                <div class="col-3"></div>
+                                            </div>
+                                         </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row text-center mt-5">
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col">
+                                            <h4 style="font-family: 'Courier New', Courier, monospace"><b>BÀI ĐĂNG NỔI BẬT</b></h4>
+                                            <center><hr style="width: 80px"></center>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class = "row">
+                                                <div class = "tdimension14">
+                                                  <a href = "./Nuocepcarot.html"> </a>
+                                                </div>
+                                            </div>
+                                            <a class="nav-link" style="color: black" href="./Nuocepcarot.html"><h5>CÁCH LÀM NƯỚC ÉP CÀ RỐT TẠI NHÀ
+                                            </h5></a>
+                                            <p>March 24, 2024</p>
+                                            <hr>
+                                        </div>
+                                    </div>
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./SodaDauTam.html"><h6>CÁCH LÀM SODA DÂU TẰM THƠM NGON KHÓ CƯỠNG MÁT LẠNH NGÀY HÈ</h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./SodaDauTam.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Soda dâu tằm/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./Banhcam.html"><h6>CÁCH LÀM BÁNH CAM NHÂN ĐẬU ĐỎ ĐƠN GIẢN </h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./Banhcam.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Bánh cam/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./Trachanhhoadaubiec.html"><h6>CÁCH LÀM NƯỚC CHANH HOA ĐẬU BIẾC TẠI NHÀ</h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./Trachanhhoadaubiec.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Trà chanh/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./Banhit.html"><h6>CÁCH LÀM BÁNH ÍT NHÂN DỪA ĐƠN GIẢN TẠI NHÀ</h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./Banhit.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Bánh ít/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                            <div class="row text-center mt-3">
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col">
+                                            <h4 style="font-family: 'Courier New', Courier, monospace"><b>DANH MỤC</b></h4>
+                                            <center><hr style="width: 80px"></center>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/Trang_Chu.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Home</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/congthuc.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Công Thức</p>  <p class="text-end danhmuc">(48)</p></a>
+                                                    <hr>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Banh_ngot_truyen_thong.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Bánh ngọt truyền thống</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Do_uong.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Đồ uống</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Breakfast.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Breakfast</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Mon_chinh.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Món chính</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Mon_trang_mieng.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Món tráng miệng</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Che.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Chè</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/log.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Log</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/contact.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Liên hệ</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/Site_map.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Site map</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+        
+        
+    </div>
+    <footer class="text-center">
+        <div class="container">
+            <div class="row text-white">
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.facebook.com/login/"><i class="fa-brands fa-facebook-f"></i> <span class="">FACEBOOK</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://twitter.com/login"><i class="fa-brands fa-x-twitter"></i> &nbsp; <span>TWITTER</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://accounts.google.com/login"><i class="fa-brands fa-google-plus-g"></i> <span>GOOGLE&nbsp;+</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.instagram.com/accounts/login/"><i class="fa-brands fa-instagram"></i> <span>INSTAGRAM</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.pinterest.com/login/"><i class="fa-brands fa-pinterest"></i> <span>PINTEREST</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.tumblr.com/login"><i class="fa-brands fa-tumblr"></i> &nbsp;&nbsp; <span>TUMBLR</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i> <span>YOU&nbsp;TUBE</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="mailto:sangc0020@gmail.com"><i class="fa-solid fa-envelope"></i> <span>EMAIL</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://accounts.snapchat.com/accounts/login"><i class="fa-brands fa-snapchat"></i> <span>SNAPCHAT</span></a></div>
+                <hr style="color: rgb(226, 215, 215);  margin-top: 30px">
+            </div>
+            <div class="row mt-3" >
+                <div class="col-3"></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Home</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">About me</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Contact</a></div>
+                <div class="col-3"></div>
+                <p style="font-size: 12px; margin-top: 30px; font-family: cursive; color: rgb(188, 181, 181)">@2024 – OS KITCHEN. All Right Reserved. Designed and Developed by Đỗ Kiều Oanh & Cao Hoài Sang.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

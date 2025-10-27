@@ -1,0 +1,393 @@
+@import url("https://fonts.googleapis.com/css2?family=Train+One&display=swap");
+@import url('https://fonts.googleapis.com/css?family=Titillium+Web:400,600');
+#search
+{
+	border-radius: 2px;
+	border: none;
+	border-bottom: solid 1px rgb(218, 195, 195);
+	outline: none;
+	width: 200px;
+	background-color: #171615;
+	color: white;
+	
+}
+
+#search:focus
+{
+    border-bottom: solid 1px rgb(48, 132, 66);
+}
+
+#nav1
+{
+    background-color: #171615;
+	height: 50px;
+	padding: 0px;
+}
+header
+{
+    height: 910px;
+    background-image: url(../img/background1.jpg);
+    background-size: cover;
+    display: flex;
+	align-items: center;
+	justify-content: center;
+    
+}
+.demo-container {
+	
+	width: 100%;
+	height: 226px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+    
+}
+.demo-element {
+	
+	flex: 1;
+	padding: 20px 10px;
+	background-color: rgba(255,255,255,.2);
+	backdrop-filter: blur(10px);
+    text-align: center;
+}
+.d-block
+{
+    width: 20px;
+}
+#nav2
+{
+    width: 100%;
+   
+}
+
+
+
+
+svg {
+	font-family: "Train One", sans-serif;
+	width: 100%; height: 100%;
+}
+svg text {
+	animation: stroke 6s infinite alternate;
+	stroke-width: 2;
+	stroke: #29c8c3;
+	font-size: 180px;
+}
+@keyframes stroke {
+	0%   {
+		fill: rgba(0,238,238,0); stroke: rgba(0,238,238,1);
+		stroke-dashoffset: 25%; stroke-dasharray: 0 50%; stroke-width: 2;
+	}
+	70%  {fill: rgba(0,238,238,0); stroke: rgba(0,238,238,1); }
+	80%  {fill: rgba(0,238,238,0); stroke: rgba(0,238,238,1); stroke-width: 3; }
+	100% {
+		fill: rgba(0,238,238,1); stroke: rgba(0,238,238,0);
+		stroke-dashoffset: -25%; stroke-dasharray: 50% 0; stroke-width: 0;
+	}
+}
+
+.alh>a>i
+{
+    border: solid 1px rgb(203, 189, 189);
+    padding: 10px 12px 10px 12px;
+    border-radius: 90px;
+    
+}
+.alh>a>i:hover
+{
+	background-color: rgb(48, 132, 66);
+	color: white;
+	transition: 1s;
+}
+
+
+
+.tdimension {
+	width: 300px;
+	height: 300px;
+	margin: 20px auto 40px auto;
+	perspective: 1000px;
+  }
+  .tdimension a {
+	display: block;
+	width: 100%;
+	height: 100%;
+	background: url("../img/background.jpg");
+	background-size: cover;
+	transform-style: preserve-3d;
+	transform: rotateX(70deg);
+	transition: all 0.8s;
+	-webkit-transition: all 0.8s;
+	-moz-transition: all 0.8s;
+	-ms-transition: all 0.8s;
+	-o-transition: all 0.8s;
+}
+  .tdimension:hover a {
+	transform: rotateX(20deg);  
+  } 
+  .tdimension a:after {
+	  content: '';
+	  position: absolute;
+	  left: 0;
+	  bottom: 0;
+	  width: 100%;
+	  height: 40px;
+	  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1));    
+	  transform: rotateX(90deg);
+	  transform-origin: bottom;
+  }
+
+
+  .nav-link>h5:hover
+  {
+	color: rgb(48, 132, 66);
+  }
+  .nav-link>h6:hover
+  {
+	color: rgb(48, 132, 66);
+  }
+
+  .danhmuc:hover
+  {
+	color: rgb(48, 132, 66);
+	background-color: rgb(221, 216, 226);
+	border-radius: 8px;
+	transition: 1s;
+	-webkit-transition: 1s;
+	-moz-transition: 1s;
+	-ms-transition: 1s;
+	-o-transition: 1s;
+}
+
+  
+
+  
+  .hover01 figure img {
+	-webkit-transform: scale(1);
+	transform: scale(1);
+	-webkit-transition: .3s ease-in-out;
+	transition: .3s ease-in-out;
+  }
+  .hover01 figure:hover img {
+	-webkit-transform: scale(1.1);
+	transform: scale(1.1);
+	
+}
+
+
+/* Flashing */
+.hover13 figure:hover img {
+	opacity: 1;
+	-webkit-animation: flash 1.5s;
+	animation: flash 1.5s;
+}
+  @-webkit-keyframes flash {
+	0% {
+	  opacity: .4;
+	}
+	100% {
+	  opacity: 1;
+	}
+  }
+  @keyframes flash {
+	0% {
+	  opacity: .4;
+	}
+	100% {
+	  opacity: 1;
+	}
+  }
+
+
+  /* Opacity #1 */
+  .hover11 figure img {
+	opacity: 1;
+	-webkit-transition: .3s ease-in-out;
+	transition: .3s ease-in-out;
+  }
+  .hover11 figure:hover img {
+	opacity: .5;
+  }
+
+
+  footer
+  {
+	background-color:#171615;
+	width: 100%;
+	height: auto;
+	padding: 30px;
+  }
+
+  
+  
+
+
+.menu {
+  font-family: 'Titillium Web';
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 600;
+}
+
+.menu * {
+  box-sizing: border-box;
+  transition: all .35s ease;
+}
+
+.menu li {
+  display: inline-block;
+  list-style: outside none none;
+  margin: .2em 1em;
+  padding: 0;
+}
+
+.menu a {
+  padding: .4em .8em;
+  color: white;
+  position: relative;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.menu a::before,
+.menu a::after {
+  content: '';
+  height: 24px;
+  width: 24px;
+  position: absolute;
+  transition: all .35s ease;
+  opacity: 0;
+}
+
+.menu a::before {
+  content: '';
+  right: 0;
+  top: 0;
+  border-top: 3px solid #3E8914;
+  border-right: 3px solid #2E640F;
+  transform: translate(-100%, 50%);
+}
+
+.menu a:after {
+  content: '';
+  left: 0;
+  bottom: 0;
+  border-bottom: 3px solid #2E640F;
+  border-left: 3px solid #3E8914;
+  transform: translate(100%, -50%)
+}
+
+.menu a:hover:before,
+.menu a:hover:after{
+  transform: translate(0,0);
+  opacity: 1;
+}
+
+.menu a:hover {
+  color: #3DA35D;
+}
+
+
+
+.naungay>a:hover
+{
+	color: #209e48;
+	background-color: white;
+	border: dashed 1px rgb(134, 194, 143);
+	width: 120px;
+	transition: 1s;
+}
+
+
+* {
+   
+    padding: 0;
+}
+
+
+
+
+
+#menu li {
+    
+    display: inline-block;
+    position: relative;
+}
+
+#menu ul li a {
+    
+    text-decoration: none;
+    display: block; 
+}
+
+
+
+.sub-menu {
+    display: none;
+    position: absolute;
+}
+#menu li:hover .sub-menu{
+    display: block;
+}
+
+
+
+
+
+#myMenu
+{
+	margin-top: 14px;
+	padding: 0px;
+	list-style-type: none;
+	background-color: #171615d9;
+	padding-left: 4px;
+	border-radius: 0px 0px 10px 10px;
+	font-family: 'Courier New', Courier, monospace;
+	font-weight: bold;
+	box-shadow: -4px 4px 6px rgb(51, 50, 50);
+	text-align: left;
+	display: none;
+	width: 250px;
+	max-height: 600px;
+	/*Đặtkíchthướctốiđachodanhsách*/overflow-y: auto;
+	 /* Cho phép cuộn dọc khi danh sách vượt quá kích thước tối đa */
+}
+
+#myMenu>li
+{
+	width: 100%;
+	margin: 0px;
+}
+
+#myMenu li a {
+	padding: 8px;
+	text-decoration: none;
+	color: rgb(48, 132, 66);
+	
+	
+	font-size: 20px;
+	display: block !important;
+}
+
+#myMenu li a:hover {
+	background-color: rgb(48, 132, 66);
+	color: white;
+	text-shadow: 2px 2px 2px rgb(223, 208, 208);
+	font-weight: bold;
+	transition: background-color 2s ease, color 0.8s ease;
+	/*Hiệuứnghover*/
+}
+
+#myMenu::-webkit-scrollbar {
+	width: 2px; /* Độ rộng của thanh cuộn */
+	height: 2px;
+}
+
+#myMenu::-webkit-scrollbar-thumb {
+	background-color: rgb(225, 166, 166); /* Màu của nút cuộn */
+	border-radius: 4px; /* Bo tròn nút cuộn */
+}
+
+#myMenu::-webkit-scrollbar-track {
+	background-color: #171615; /* Màu nền của thanh cuộn */
+}

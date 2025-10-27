@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" type="image/png" href="../img/logWeb3.png"/>
+    <script src="javascrip.js" type="text/javascrip"></script>
+    <script src="../HTML/javascrip.js"></script>
+    <style>
+        #video_background
+        {
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        height: auto;
+        z-index: -1000;
+        overflow: hidden;
+        }
+
+        #nen
+        {
+            width: 800px;
+            height: 560px;
+            border-radius: 2px 14px 2px 14px;
+            
+            margin-top: 120px;
+            margin-left: 80px;
+            background-color: rgba(245, 251, 248, 0.166);
+            color: white;
+        }
+
+        .input
+        {
+            color: black;
+            background-color: rgba(91, 81, 81, 0.4);
+            
+        }
+        .input:focus
+        {
+            background-color: rgba(226, 181, 181, 0.645);
+            transition: 4s;
+            
+            border: solid 1px #ffee10;
+        }
+
+        #nut
+        {
+            width: 120px;
+            height: 40px;
+        }
+
+        .wr
+        {
+            
+            text-align: center;
+            color: rgb(229, 201, 140);
+        }
+        
+    </style>
+</head>
+
+<body>
+    
+    <nav id="nav1" class="fixed-top">
+        <div class="container-fluid" >
+            <div class="row">
+                    <ul class="nav justify-content-center menu w-100">
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Trang_Chu.html">Home</a></li>
+                        <li class="nav-item m-0">
+                            <div class="" id="menu">
+                                <ul>
+                                    <li><a class="nav-link" href="../HTML/congthuc.html">Recipes</a>
+                                        <ul class="sub-menu ms-0" style="width: 180px; padding: 0px; text-align: left; background-color: #171615; border-radius: 0px 0px 10px 10px; box-shadow: -6px 6px 4px rgb(75, 70, 70)">
+                                            <li><a href="../HTML/Banh_ngot_truyen_thong.html">Bánh Ngọt</a></li>
+                                            <li><a href="../HTML/Breakfast.html">Breakfast</a></li>
+                                            <li><a href="../HTML/Mon_chinh.html">Món Chính</a></li>
+                                            <li><a href="../HTML/Mon_trang_mieng.html">Tráng Miệng</a></li>
+                                            <li><a href="../HTML/Do_uong.html">Đồ Uống</a></li>
+                                            <li><a href="../HTML/Che.html">Chè</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/log.html">Log</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/contact.html" style="background-color: #303030; border-radius: 10px 0px 10px 0px">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/login.html">Log in</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Site_map.html">Sitemap</a></li>
+                        <li class="nav-item mt-2" style="display: inline-block"><input id="search" type="search" placeholder="Searching..." onkeyup="timkiem()"> <a href="#search"><i class="fa-solid fa-magnifying-glass text-white"></i></a>
+                            <ul id="myMenu" class="sub-menu ms-0">
+        
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="" onclick="hienthigiohang(event)"><i id="gio" class="fa-solid fa-bag-shopping"></i></a></li>
+                    </ul>
+            </div>         
+        </div>
+    </nav>
+
+    
+    
+    <div class="container-sm mt-5" style="font-family: cursive">
+        <section style="margin-left: 160px; width: 70%">
+            <video id="video_background" preload="auto" autoplay="true" loop="loop" muted volume="0">
+                <source src="../img/background_video2.mp4" type="video/webm"/>
+            </video>
+
+            <div id="nen" class="p-1">
+                <h2 class="text-center mt-1" style="color: rgb(48, 132, 66)">Contact Us</h2>
+                <div class="row">
+                    <div class="col-lg" style="height: 480px; border-right: solid 1px rgb(138, 221, 127)">
+                        <div class="col-12">
+                            <h2 class="ms-5">At Your Service</h2>
+                            <p>Tel: 0366866248  |  Gmail: sangc0020@gmail.com</p> <br>
+                            <p>We welcome queries, feedback and suggestions. We want to hear from you!</p>
+                        </div>
+                        <div class="col-12 text-center mt-2">
+                            <span id="plane" style="color: rgb(48, 132, 66); font-size: 100px">&nbsp;</span>
+                        </div>
+                        <div class="col-12 text-center mt-4 fs-2 w-100">
+                            <span id="thank" style="text-align: center; color: rgb(48, 132, 66) ">&nbsp;</span>
+                        </div>
+                    </div>
+
+
+
+
+                    <div class="col-lg">
+                        <form action="">
+                            <div class="col-lg-12">
+                                <label class="form-label" for="name">Enter Your Name</label>
+                                <input id="name" type="text" placeholder="Your name" class="form-control input">
+                                <span id="nametb" class="wr">&nbsp;</span>
+                            </div>
+
+                            <div class="col-lg-12">
+                                <label class="form-label" for="email">Enter Your Email</label>
+                                <input id="email" type="text" placeholder="Your email" class="form-control input">
+                                <span id="emailtb" class="wr">&nbsp;</span>
+                            </div>
+                            
+                            <div class="col-lg-12">
+                                <label class="form-label" for="phone">Enter Your Phone</label>
+                                <input id="phone" type="text" placeholder="Phone" class="form-control input">
+                                <span id="phonetb" class="wr">&nbsp;</span>
+                            </div>
+
+                            <div class="col-lg-12">
+                                <label for="message" class="form-label">Enter Your Message</label>
+                                <textarea id="message" name="" id="" cols="40" rows="4" class="input" style="border: none; outline: none; border-radius: 2px 10px 2px 10px"></textarea>
+                                <span id="messagetb" class="wr">&nbsp;</span>
+                            </div>
+
+                            <div class="col-lg-12">
+                                <button id="nut" class="btn btn-outline-success mt-2" type="button">Submit</button> <span id="tb" class="ms-4 wr"></span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+
+    <script>
+        $(document).ready(function()
+        {
+            var name= $("#name");
+            var nametb= $("#nametb");
+            function ktname()
+            {
+                var regex= /^([A-Z]{1}[a-z]{0,7})(\s[A-Z]{1}[a-z]{0,7})*$/;
+                if(name.val()=== '')
+                {
+                    nametb.html("Vui lòng nhập họ tên của bạn.");
+                    return false;
+                }
+                if(!regex.test(name.val()))
+                {
+                    nametb.html("Vui lòng nhập đúng họ tên với kí tự đầu viết hoa.");
+                    return false;
+                }
+                nametb.html('<i class="fa-solid fa-check text-success"></i>');
+                return true;
+            }
+            name.blur(ktname);
+
+            var email= $("#email");
+            var emailtb= $("#emailtb");
+            function ktemail()
+            {
+                var regex= /^[A-Za-z0-9._%+-]+@gmail\.com$/;
+                if(email.val()=== '')
+                {
+                    emailtb.html("Vui lòng nhập Email liên hệ.")
+                    return false;
+                }
+                if(!regex.test(email.val()))
+                {
+                    emailtb.html("Vui lòng nhập đúng định dạng ví dụ abc4@gmail.com.");
+                    return false;
+                }
+                emailtb.html('<i class="fa-solid fa-check text-success"></i>');
+                return true;
+            }
+            email.blur(ktemail);
+
+            var phone= $("#phone");
+            var phonetb= $("#phonetb");
+            function ktphone()
+            {
+                var regex= /^0[2-9]{1}[0-9]{8}$/;
+                if(phone.val()=== '')
+                {
+                    phonetb.html("vui lòng nhập Số điện thoại.");
+                    return false;
+                }
+                if(!regex.test(phone.val()))
+                {
+                    phonetb.html("Vui lòng nhập chính xác Số điện thoại");
+                    return false;
+                }
+                phonetb.html('<i class="fa-solid fa-check text-success"></i>');
+                return true;
+            }
+            phone.blur(ktphone);
+
+            var message= $("#message");
+            var messagetb= $("#messagetb");
+            function ktmessage()
+            {
+                if(message.val()=== '')
+                {
+                    messagetb.html("Vui lòng để lại lời nhắn.");
+                    return false;
+                }
+                messagetb.html('<i class="fa-solid fa-check text-success"></i>')
+            }
+            message.blur(ktmessage);
+
+            $("#nut").click(function()
+            {
+                if(!ktname() || !ktemail() || !ktphone())
+                {
+                    $("#tb").html("Vui lòng nhập đầy đủ thông tin.");
+                    return false;
+                }
+                $("#plane").html('<i class="fa-regular fa-paper-plane"></i>').fadeIn();
+                $("#thank").html("Thank for"+'<br>'+name.val()+"!!!").fadeIn();
+            });
+        });
+    </script>
+
+
+
+
+    <footer class="text-center fixed-bottom">
+        <div class="container">
+            <div class="row text-white">
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-facebook-f"></i> <span class="">FACEBOOK</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-x-twitter"></i> &nbsp; <span>TWITTER</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-google-plus-g"></i> <span>GOOGLE&nbsp;+</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-instagram"></i> <span>INSTAGRAM</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-pinterest"></i> <span>PINTEREST</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-tumblr"></i> &nbsp;&nbsp; <span>TUMBLR</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-youtube"></i> <span>YOU&nbsp;TUBE</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-solid fa-envelope"></i> <span>EMAIL</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-snapchat"></i> <span>SNAPCHAT</span></a></div>
+                <hr style="color: rgb(226, 215, 215);  margin-top: 30px">
+            </div>
+            <div class="row mt-3" >
+                <div class="col-3"></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Home</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">About me</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Contact</a></div>
+                <div class="col-3"></div>
+                <p style="font-size: 12px; margin-top: 30px; font-family: cursive; color: rgb(188, 181, 181)">@2024 – OS KITCHEN. All Right Reserved. Designed and Developed by Đỗ Kiều Oanh & Cao Hoài Sang.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bánh pía sầu riêng đậu xanh</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="javascrip.js" type="text/javascrip"></script>
+    <script src="../HTML/javascrip.js"></script>
+    <link rel="shortcut icon" type="image/png" href="../img/logWeb3.png"/>
+    <style>
+        #guingay
+        {
+            width: 140px;
+            height: 40px;
+            border-radius: 10px;
+            border: none;
+            background-color: rgb(225, 166, 166);
+            color: rgb(48, 132, 66);
+            margin-bottom: 20px
+        }
+        #guingay:hover
+        {
+            background-color: rgb(247, 115, 115);
+            transition: 4s;
+            color: white;
+        }
+        #phanhoi
+        {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            border: solid 1px rgb(214, 178, 178);
+            outline: none;
+            border-radius: 4px;
+        }
+        #phanhoi:focus
+        {
+            border: solid 1px rgb(220, 144, 144);
+            background-color: rgb(245, 232, 232);
+            transition: 4s;
+            color: rgb(48, 132, 66);;
+        }
+
+        #name, #email
+        {
+            border: solid 1px rgb(214, 178, 178);
+            
+            border-radius: 4px;
+        }
+        #name:focus
+        {
+            border: solid 1px rgb(220, 144, 144);
+            background-color: rgb(245, 232, 232);
+            transition: 4s;
+            color: rgb(48, 132, 66);
+        }
+        #email:focus
+        {
+            border: solid 1px rgb(220, 144, 144);
+            background-color: rgb(245, 232, 232);
+            transition: 4s;
+            color: rgb(48, 132, 66);
+        }
+
+        .wr
+        {
+            color: rgb(229, 201, 140);
+        }
+        .menu{
+            text-decoration: none;
+        }
+        .tdimension24 {
+	width: 300px;
+	height: 300px;
+	margin: 20px auto 40px auto;
+	perspective: 1000px;
+  }
+  .tdimension24 a {
+	display: block;
+	width: 100%;
+	height: 100%;
+	background: url("../img/banhmi.jpg");
+	background-size: cover;
+	transform-style: preserve-3d;
+	transform: rotateX(70deg);
+	transition: all 0.8s;
+	-webkit-transition: all 0.8s;
+	-moz-transition: all 0.8s;
+	-ms-transition: all 0.8s;
+	-o-transition: all 0.8s;
+}
+  .tdimension24:hover a {
+	transform: rotateX(20deg);  
+  } 
+  .tdimension24 a:after {
+	  content: '';
+	  position: absolute;
+	  left: 0;
+	  bottom: 0;
+	  width: 100%;
+	  height: 40px;
+	  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1));    
+	  transform: rotateX(90deg);
+	  transform-origin: bottom;
+  }
+    </style>
+</head>
+
+<body>
+    
+    <nav id="nav1" class="fixed-top">
+        <div class="container-fluid" >       
+            <div class="row">
+                <ul class="nav justify-content-center menu w-100">
+                    <li class="nav-item"><a class="nav-link" href="../HTML/Trang_Chu.html" >Home</a></li>
+                    <li class="nav-item m-0">
+                        <div class="" id="menu">
+                            <ul>
+                                <li><a class="nav-link" href="../HTML/congthuc.html" style="background-color: #303030; border-radius: 10px 0px 10px 0px">Recipes</a>
+                                    <ul class="sub-menu ms-0" style="width: 180px; padding: 0px; text-align: left; background-color: #171615; border-radius: 0px 0px 10px 10px; box-shadow: -6px 6px 4px rgb(75, 70, 70)">
+                                        <li><a href="../HTML/Banh_ngot_truyen_thong.html">Bánh Ngọt</a></li>
+                                        <li><a href="../HTML/Breakfast.html">Breakfast</a></li>
+                                        <li><a href="../HTML/Mon_chinh.html">Món Chính</a></li>
+                                        <li><a href="../HTML/Mon_trang_mieng.html">Tráng Miệng</a></li>
+                                        <li><a href="../HTML/Do_uong.html">Đồ Uống</a></li>
+                                        <li><a href="../HTML/Che.html">Chè</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/log.html">Log</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/login.html">Log in</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../HTML/Site_map.html">Sitemap</a></li>
+                    <li class="nav-item mt-2" style="display: inline-block"><input id="search" type="search" placeholder="Searching..." onkeyup="timkiem()"> <a href="#search"><i class="fa-solid fa-magnifying-glass text-white"></i></a>
+                        <ul id="myMenu" class="sub-menu ms-0">
+        
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="" onclick="hienthigiohang(event)"><i id="gio" class="fa-solid fa-bag-shopping"></i></a></li>
+                </ul>
+            </div>          
+        </div>
+    </nav>
+
+    
+
+    <header>
+        <div class="container-fluid text-center demo-container">
+            <legend class="demo-element w-100 " style="text-shadow: 6px 6px 4px rgb(84, 80, 80)">
+                <div class="wrapper">
+                    <svg>
+                        <text x="50%" y="50%" dy=".35em" text-anchor="middle">
+                            OS Kitchen
+                        </text>
+                    </svg>
+                </div>
+            </legend>
+        </div>
+    </header>
+    <nav class="mt-5" id="nav2">
+        <div class="container-sm mt-5" style="font-family: cursive">
+            <div class="row">
+                <div class="col-lg-8">
+                    <section>
+                        <div class=" row-cols-md-1 g-4 container-fluid ">
+                        <img style="border-radius: 20px;" src="../img/Bánh pía sầu riêng/h1.jpg" alt="" width="100%" height="90%">
+                        <h1 class=" my-4 mt-2" style="font-size: 30px; font-weight: bold;">Cánh làm bánh pía đặc sản thơm ngon nức mũi ngay chính ngôi nhà của mình</h1>
+                        <h3 style="font-weight: bold; color: blueviolet;" > Giới thiệu</h3>
+                        <p>Bánh Pía Sầu Riêng Đậu Xanh, đặc sản Sóc Trăng, là sự kết hợp độc đáo giữa bánh Trung Thu và nguyên liệu địa phương. Vị ngọt bùi của đậu xanh, béo ngậy của sầu riêng và mặn mặn của trứng muối tạo nên hương vị khó cưỡng. Bánh Pía là món quà ý nghĩa và món ăn không thể thiếu trong dịp đặc biệt.
+                            Cùng vào bếp hôm nay để làm món bánh pía sầu riêng đậu xanh này ngay với <a href="http://127.0.0.1:5500/BT%20l%E1%BB%9Bn%20-%20Copy%20(2)/HTML/Trang%20Ch%E1%BB%A7.html">OS Kitchen</a> nhé!
+                        </p>
+                        </div>
+                        <div class=" mt-3 p-2" style="border: 1px solid rgb(241, 233, 233);">
+                            <h5 style=" font-weight: bold">Dụng cụ làm bánh: </h5>
+                            <p>Cân, bát, muỗng, dao, thớt, lò nướng, khuôn bánh pía, cọ phết, giấy nến,...</p>
+                        </div>
+                        <div class=" mt-3 p-2" style="border: 1px solid rgb(241, 233, 233);">
+                            <h5 style="font-weight: bold;">Nguyên liệu làm :</h5>
+                            <ul>
+                                <li>Bột mì đa dụng: 340gr</li>
+                                <li>Đậu xanh cà vỏ: 100gr</li>
+                                <li>Sầu riêng (đã bỏ hạt): 200gr</li>
+                                <li>Bột bắp: 10gr</li>
+                                <li>Dầu ăn: 135ml</li>
+                                <li>Đường: 125gr</li>
+                                <li>Lòng đỏ trứng gà: 1 cái</li>
+                                <li>Màu đỏ thực phẩm: 1 ít</li>
+                                <li>Muối: 1 ít</li>
+                            </ul>
+                        </div>
+                        <div class=" mt-3 p-2" style="border: 1px solid rgb(241, 233, 233);">
+                            <h2 style="font-weight: bold;">Cách chế biến Bánh Pía Sầu Riêng Đậu Xanh</h2>
+                            <div class="row">
+                                <div class="col-1 mt-3">
+                                    <span class="px-3 py-2 " style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black">1</span>
+                                </div>
+                                <div class="col-11 mt-3">
+                                    <h5 style="font-weight: bold;">Sên nhân đậu xanh và sầu riêng</h5>
+                                    <p>
+                                       - Đầu tiên, bạn vo sạch đậu xanh rồi ngâm đậu với nước trong khoảng 4 - 6 tiếng.
+                                    </p>
+                                    <p>
+                                        - Cho 100gr đậu xanh cà vỏ đã ngâm cùng 300ml nước, 1/2 muỗng cà phê muối vào trong nồi rồi đun ở lửa nhỏ vừa đến khi đậu mềm hẳn. Trong lúc nấu bạn nhớ vợt bọt trắng nổi lên nhé!
+                                    </p>
+                                    <p>
+                                        - Đến lúc nước trong nồi cạn, đậu xanh bóp thấy mềm nát thì múc đậu cho vào máy xay sinh tố, xay cho nhuyễn mịn.
+                                    </p>
+                                    <div class="row" >
+                                        <div class="col-6 p-0" >
+                                            <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h2.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                        <div class="col-6 p-0">
+                                            <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h3.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                    </div>
+                                    <p>
+                                        - Cho đậu đã xay, 60gr đường vào chảo, bật nhỏ lửa, sên cho đến khi đường tan ra hết thì bạn cho lần lượt 30ml dầu ăn vào, trộn đều để hỗn hợp trộn lẫn vào nhau.
+                                    </p>
+                                    <p>
+                                        - Tiếp đó, bạn khuấy 10gr bột bắp với 20ml nước lọc rồi cho từ từ vào trong chảo sên đậu, dùng vá trộn đều để hỗn hợp quyện vào nhau.
+                                    </p>
+                                    <p>
+                                        - Bạn tiếp tục sên nhỏ lửa đến khi hỗn hợp trong chảo trở thành một khối kết dính, dẻo mềm, còn hơi ẩm thì bạn tắt bếp, cho ra tô, bọc kín lại bằng màng bọc thực phẩm và để sang một bên.
+                                    </p>
+                                    <p>
+                                        - Cùng với đó, bạn cho vào trong chảo, 200gr thịt sầu riêng, 20gr đường, bật nhỏ lửa, sên đến khi tan đường, sầu riêng chuyển sang màu hơi trong là được.
+                                    </p>
+                                    <div class="row">
+                                        <div class="col-6 p-0">
+                                            <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h4.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                        <div class="col-6 p-0">
+                                            <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h5.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            <div class="row">
+                                <div class="col-1 mt-3">
+                                    <span class="px-3 py-2 " style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black">2</span>
+                                </div>
+                                <div class="col-11 mt-3">
+                                    <h5 style="font-weight: bold;">Trộn và nhồi bột làm vỏ bánh</h5>
+                                    <p>
+                                        - Cho vào trong tô 230gr bột mì đa dụng, 45gr đường, 1/3 muỗng cà phê muối, dùng phới dẹt trộn hỗn hợp. Sau đó, cho tiếp vào 60ml dầu ăn vào hỗn hợp bột khô và trộn đều.
+                                    </p>
+                                    <div class="row">
+                                        <div class="col-6 p-0">
+                                            <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h6.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                        <div class="col-6 p-0">
+                                            <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h7.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                    </div>
+                                    <p>
+                                        - Tiếp theo, bạn cho từ từ 75ml nước vào rồi trộn đến khi hỗn hợp trở thành một khối bột đồng nhất thì bạn cho bột ra ngoài một mặt phẳng và nhồi bột cho đến khi khối bột trở nên dẻo, mịn là được.
+                                    </p>
+                                    <p>
+                                        - Cho lại khối bột vào trong tô, bọc kín tô bằng màng bọc thực phẩm để bột nghỉ trong khoảng thời gian từ 15 - 20 phút.
+                                    </p>
+                                    <div class="row">
+                                        <div class="col-6 p-0">
+                                            <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h8.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                        <div class="col-6 p-0">
+                                            <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h9.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            <div class="row">
+                                <div class="col-1 mt-3">
+                                    <span class="px-3 py-2 " style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black">3</span>
+                                </div>
+                                <div class="col-11 mt-3">
+                                    <h5 style="font-weight: bold;">Trộn hỗn hợp bột dầu (bột ruột)</h5>
+                                    <p>
+                                        - Cho 110gr bột mì đa dụng, 45gr dầu ăn vào trong tô, dùng phới dẹt trộn đều đến khi bột trở nên đồng nhất, dẻo, mịn và ươn ướt thì dùng màng bọc thực phẩm bọc kín lại rồi cho bột nghỉ khoảng 15 - 20 phút.
+                                    </p>
+                                    
+                                    <div class="row mt-0 p-0">
+                                        <div class="col-6 p-0">
+                                            <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h10.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                        <div class="col-6 p-0">
+                                            <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h11.jpg" alt="" width="99%" height="99%">
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        
+                        <div class="row">
+                            <div class="col-1 mt-3">
+                                <span class="px-3 py-2 " style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black">4</span>
+                            </div>
+                            <div class="col-11 mt-3">
+                                <h5 style="font-weight: bold;">Chuẩn bị nhân đậu xanh sầu riêng trứng muối</h5>
+                                <p>
+                                    - Trước tiên, đối với trứng muối bạn tách lấy lòng đỏ, sau đó đem rửa sạch với rượu rồi hấp chín.
+                                </p>
+                                <p>
+                                    - Phần nhân đậu xanh bạn chia đều thành 10 viên, mỗi viên nhân có trọng lượng khoảng 38gr. Xong đặt viên nhân đậu xanh trên tay,
+                                    ấn dẹt ra, cho 1 muỗng cà phê nhân sầu riêng vào giữa.
+                                </p>
+                                <div class="row">
+                                    <div class="col-6 p-0">
+                                        <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h12.jpg" alt="" width="99%" height="99%">
+                                    </div>
+                                    <div class="col-6 p-0">
+                                        <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h13.jpg" alt="" width="99%" height="99%">
+                                    </div>
+                                </div>
+                                <p>
+                                    - Sau khi cho nhân vào giữa thì ta túm lại rồi vo tròn. Nếu bạn thích nhân bánh có thêm độ béo và ngọt thì bọc thêm phần mỡ đường vào nhân nhé! 
+                                </p>
+                                <p>
+                                    - Tiếp đó, bạn bỏ lòng đỏ trứng muối đã được sơ chế lên trên các viên nhân, đặt ra dĩa rồi dùng màng bọc thực phẩm bọc kín lại.
+                                </p>
+                                <div class="row">
+                                    <div class="col-6 p-0">
+                                        <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h14.jpg" alt="" width="99%" height="99%">
+                                    </div>
+                                    <div class="col-6 p-0">
+                                        <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/h15.jpg" alt="" width="99%" height="99%">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    <div class="row">
+                        <div class="col-1 mt-3">
+                            <span class="px-3 py-2 " style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black">5</span>
+                        </div>
+                        <div class="col-11 mt-3">
+                            <h5 style="font-weight: bold;">Chia và cán bột</h5>
+                            <p>
+                                - Phần bột vỏ bánh và phần bột dầu (bột ruột) bạn chia thành 10 phần tương ứng với phần nhân bánh.
+                            </p>
+                            <p>
+                                - Cho viên bột vỏ ra mặt phẳng dùng tay ấn cho dẹt ra. Cho một viên bột ruột vào chính giữa, dàn đều bột ra nhưng đừng dàn ra sát viền phần bột vỏ, sau đó túm bột lại thành viên.
+                            </p>
+                            <div class="row">
+                                <div class="col-6 p-0">
+                                    <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i1.jpg" alt="" width="99%" height="99%">
+                                </div>
+                                <div class="col-6 p-0">
+                                    <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i2.jpg" alt="" width="99%" height="99%">
+                                </div>
+                            </div>
+                            <p>
+                                - Bạn lật viên bột lại, cho phần mép bột nằm dưới, dùng cây lăn bột cán thành miếng bột mỏng, dài hình oval. Sau đó, bạn lật mặt bột lại, cuộn miếng bột rồi dùng cây cán bột cán mỏng theo chiều dọc ra thêm lần nữa.
+                            </p>
+                            <p>
+                                - Tiếp theo bạn lại lật mặt bột rồi cuộn thêm một lần nữa và dùng tay đè nhẹ miếng bột xuống cho hơi dẹt ra rồi lấy màng bọc thực phẩm bọc kín lại để bột không bị khô.
+                            </p>
+                            <div class="row">
+                                <div class="col-6 p-0">
+                                    <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i3.jpg" alt="" width="99%" height="99%">
+                                </div>
+                                <div class="col-6 p-0">
+                                    <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i4.jpg" alt="" width="99%" height="99%">
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                <div class="row">
+                    <div class="col-1 mt-3">
+                        <span class="px-3 py-2 " style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black">6</span>
+                    </div>
+                    <div class="col-11 mt-3">
+                        <h5 style="font-weight: bold;">Bọc nhân bánh và trang trí</h5>
+                        <p>
+                            - Tiếp đến, bạn dùng cây cán bột cán phần vỏ bánh vừa chuẩn bị thành miếng bột mỏng và rộng sao cho phần rìa bột cán mỏng hơn phần bên trong.
+                        </p>
+                        <p>
+                            - Đặt phần nhân đậu xanh sầu riêng trứng muối vào giữa miếng bột, cầm lên tay và lật úp lại để phần vỏ bánh ngửa lên trên. Túm mép bột và nắn cho phần vỏ bánh bao bọc phần nhân bên trong.
+                        </p>
+                        <div class="row">
+                            <div class="col-6 p-0">
+                                <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i5.jpg" alt="" width="99%" height="99%">
+                            </div>
+                            <div class="col-6 p-0">
+                                <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i6.jpg" alt="" width="99%" height="99%">
+                            </div>
+                        </div>
+                        <p>
+                            - Bạn cho ra chén 1 muỗng cà phê bột màu thực phẩm đỏ, 10ml nước lọc, khuấy cho tan. Thả một miếng bông tẩy trang vào trong để hút nước màu và đặt phần mặt khuôn có hoa văn của mộc tiếp xúc với bông tẩy trang.
+                        </p>
+                        <p>
+                            - Lúc này bạn chỉnh bánh lại cho hợp ý bạn rồi ấn nhẹ phần mộc đã chuẩn bị lên mặt vỏ bánh.
+                        </p>
+                        <div class="row">
+                            <div class="col-6 p-0">
+                                <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i7.jpg" alt="" width="99%" height="99%">
+                            </div>
+                            <div class="col-6 p-0">
+                                <img style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i8.jpg" alt="" width="99%" height="99%">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-1">
+                        <span class="px-3 py-2" style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black;">7</span>
+                    </div>
+                    <div class="col-11">
+                        <h5 style="font-weight: bold;">Nướng bánh</h5>
+                        <p>
+                            - Bật lò nướng chế độ lửa trên dưới, nhiệt độ 180 độ C trước khi nướng bánh khoảng 15 phút để làm nóng lò.
+                        </p>
+                        <p>
+                            - Lót một miếng giấy nướng lên trên khay nướng, xếp bánh lên khay, cho vào rãnh giữa lò và nướng ở nhiệt độ 175 độ C trong thời gian khoảng 15 - 18 phút.
+                        </p>
+                        <p>
+                            - Sau đó, bạn lọc cho 1 cái lòng đỏ trứng gà vào chén cùng 5ml nước, đánh đều cho lòng đỏ tan ra.
+                        </p>
+                        <div class="row">
+                            <div class="col-6 p-0">
+                                <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/i9.jpg" alt="" width="99%" height="99%">
+                            </div>
+                            <div class="col-6 p-0">
+                                <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/j1.jpg" alt="" width="99%" height="99%">
+                            </div>
+                        </div>
+                        <p>
+                            - Lúc này bạn lấy bánh ra, quét một lớp thật mỏng lòng đỏ trứng gà khắp bề mặt trứng rồi cho vào lại trong lò, nướng trong 5 - 7 phút với nhiệt độ 175 độ C.
+                        </p>
+                        <div class="row">
+                            <div class="col-6 p-0">
+                                <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/j2.jpg" alt="" width="99%" height="99%">
+                            </div>
+                            <div class="col-6 p-0">
+                                <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/j3.jpg" alt="" width="99%" height="99%">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+                <div class="row">
+                    <div class="col-1">
+                        <span class="px-3 py-2" style="background-color: rgb(239, 233, 233); border-radius: 10px; padding: 11px; margin: 20px; border: 1px solid black;">8</span>
+                    </div>
+                    <div class="col-11">
+                        <h5 style="font-weight: bold;">Thành phẩm</h5>
+                        <p>
+                            - Vậy là bạn đã thành xong món bánh pía đậu xanh sầu riêng thơm ngon rồi đó. Để bánh pía ăn ngon nhất bạn nên chờ bánh qua một ngày, lúc này lớp dầu được tươm ra làm cho bánh mềm thơm chuẩn vị.
+                        </p>
+                        <div class="row">
+                            <div class="col-6 p-0">
+                                <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/j4.jpg" alt="" width="99%" height="99%">
+                            </div>
+                            <div class="col-6 p-0">
+                                <img  style="border-radius: 10px;" src="../img/Bánh pía sầu riêng/j5.jpg" alt="" width="99%" height="99%">
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div id="carouselExample" class="carousel slide mt-3 p-2" data-bs-ride="carousel" style="border: 1px solid rgb(241, 233, 233);">
+                <div class="text-center">
+                    <p>---------------Các bài viết liên quan---------------</p>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col">
+                                <div class="card-body naungay">
+                                    <img src="../img/Bánh Tai Yến/6a.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                    <h5 class="card-title text-center"><b>Bánh tai yến</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh tai yến là một loại bánh truyền thống của Việt Nam, và còn là một trong những đặc sản miền Tây sông nước. Bánh này được ưa chuộng...</p>
+                                    <a href="./BanhTaiYen.html" class="btn btn-primary">Nấu Ngay</a>
+                                </div>
+                               </div>
+                            <div class="col">
+                                <div class="card-body naungay">
+                                    <img src="../img/Bánh bao nhân thịt, trứng/h1.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                    <h5 class="card-title text-center"><b>Bánh bao nhân thịt</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh bao nhân thịt trứng là món ăn kết hợp hoàn hảo giữa vị béo ngậy của trứng, vị đậm đà của thịt và vị mềm mại của vỏ bánh. Món ăn này
+                                        ...</p>
+                                    <a href="./Banhbaonhanthittrung.html" class="btn btn-primary">Nấu Ngay</a>
+                                </div>
+                               </div>
+                               <div class="col ">
+                                <div class="card-body naungay">
+                                    <img src="../img/Sữa chua/h1.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                    <h5 class="card-title text-center"><b>Sữa chua</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Sữa chua là món ăn được làm từ sữa bò, sữa dê hoặc sữa động vật khác đã được lên men bởi vi khuẩn có lợi. Sữa chua có vị chua thanh
+                                        ...</p>
+                                    <a href="./Suachua.html" class="btn btn-primary">Nấu Ngay</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                      </div>
+                  <div class="carousel-item">
+                    <div class="row">
+                        <div class="col">
+                            <div class="card-body naungay">
+                                <img src="../img/Kem sầu riêng/h1.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                <h5 class="card-title text-center"><b>Kem sầu riêng</b></h5>
+                                <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                <center><hr class="justify-content-center" style="width: 80px"></center>
+                                <p class="card-text">Kem sầu riêng là món tráng miệng được yêu thích bởi hương vị béo ngậy, thơm lừng đặc trưng của sầu riêng. Món kem này có thể được
+                                    ...</p>
+                                <a href="./KemSâuRiêng.html" class="btn btn-primary">Nấu Ngay</a>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card-body naungay">
+                                <img src="../img/Soda dâu tằm/h1.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                <h5 class="card-title text-center"><b>Soda dâu tằm</b></h5>
+                                <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                <center><hr class="justify-content-center" style="width: 80px"></center>
+                                <p class="card-text">Soda dâu tằm là món thức uống thanh mát, chua ngọt và có màu tím bắt mắt. Món này được làm từ những nguyên liệu đơn giản như
+                                    ...</p>
+                                <a href="./SodaDauTam.html" class="btn btn-primary">Nấu Ngay</a>
+                            </div>
+                           </div>
+                        <div class="col">
+                            <div class="card-body naungay">
+                                <img src="../img/Sandwich trứng mayonaise/h1.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                <h5 class="card-title text-center"><b>Sandwich trứng mayonaise</b></h5>
+                                <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                <center><hr class="justify-content-center" style="width: 80px"></center>
+                                <p class="card-text">Sandwich trứng sốt mayonnaise là một món ăn sáng phổ biến, được yêu thích bởi hương vị thơm ngon, dễ làm và đầy đủ dinh dưỡng. Món
+                                    ...</p>
+                                <a href="./Sandwich trứng mayonaise.html" class="btn btn-primary">Nấu Ngay</a>
+                            </div>
+                        </div>
+                  </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="row">
+                        <div class="col ">
+                            <div class="card-body naungay">
+                                <img src="../img/Súp cua/h1.webp" class="d-block w-100" style="height: 176px;" alt="...">
+                                <h5 class="card-title text-center"><b>Súp cua</b></h5>
+                                <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                <center><hr class="justify-content-center" style="width: 80px"></center>
+                                <p class="card-text">Súp cua là món ăn quen thuộc và được yêu thích bởi hương vị thơm ngon, thanh đạm và dễ ăn. Món ăn này thường được dùng làm món ăn
+                                    ...</p>
+                                <a href="./Supcua.html" class="btn btn-primary">Nấu Ngay</a>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card-body naungay">
+                                <img src="../img/Sườn sào chua ngọt/h1.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                <h5 class="card-title text-center"><b>Sườn sào chua ngọt</b></h5>
+                                <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                <center><hr class="justify-content-center" style="width: 80px"></center>
+                                <p class="card-text">Sườn chua ngọt là một món ăn đặc trưng của ẩm thực miền Nam Việt Nam, thuộc hàng món ăn dân dã nhưng lại rất ngon 
+                                    ...</p>
+                                <a href="./Suonxaochuangot.html" class="btn btn-primary">Nấu Ngay</a>
+                            </div>
+                           </div>
+                        <div class="col">
+                            <div class="card-body naungay">
+                                <img src="../img/Trà chanh/h1.jpg" class="d-block w-100" style="height: 176px;" alt="...">
+                                <h5 class="card-title text-center"><b>Trà chanh hoa đậu biếc</b></h5>
+                                <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                <center><hr class="justify-content-center" style="width: 80px"></center>
+                                <p class="card-text">Trà chanh hoa đậu biếc là một thức uống ngon miệng và đầy màu sắc được làm từ hoa đậu biếc, chanh và đường. Nước hoa đậu biếc
+                                    ...</p>
+                                <a href="./Trachanhhoadaubiec.html" class="btn btn-primary">Nấu Ngay</a>
+                            </div>
+                        </div>
+                  </div>
+                </div>
+                
+              </div>
+        
+        
+                        
+                    </section>
+                    <div id="noidungphanhoi" class="row  mt-4 pb-4" style="border-bottom: solid 1px rgb(176, 158, 158); display: none">
+                        <div class="row">
+                            <h2 id="tieude" style="color:  rgb(48, 132, 66)"><i style="color: rgb(192, 128, 128)" class="fa-solid fa-heart-circle-plus"></i>&nbsp;Phản hồi</h2>
+                            <div class="row">
+                                <div class="col-1">
+                                    <img src="../img/Trà xoài ngâm/dog.webp" alt="" style="width: 70px; height: 70px; border-radius: 90px">
+                                </div>
+                                <div class="col-11">
+                                    <div id="nameht" class="col-12"><b></b></div>
+                                    <div id="time" class="col-12" style="color: rgb(229, 169, 105); font-size: 12px"></div>              
+                                    <div id="phanhoiht" class="col-12 mt-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col-lg">
+                            <h2 style="color:  rgb(48, 132, 66)"><i style="color: rgb(192, 128, 128)" class="fa-solid fa-hand-holding-heart"></i>&nbsp;Phản hồi tới OSKITCHEN</h2>
+                            <textarea id="phanhoi" name="" id="" cols="96" rows="4" placeholder="Viết cho OSKITCHEN"></textarea>
+                            <span id="phanhoitb"  class="wr">&nbsp;</span>
+                            <div class="row w-100">
+                                <div class="col-lg-6">
+                                    <input id="name" type="text" placeholder="Name" class="form-control">
+                                    <span id="nametb"  class="wr">&nbsp;</span>
+                                </div>
+                                <div class="col-lg-6 p-0">
+                                    <input id="email" type="email" placeholder="Email" class="form-control">
+                                    <span id="emailtb" class="wr">&nbsp;</span>
+                                </div>
+                            </div>
+                            <input id="guingay" type="button" value="Gửi ngay"> <span id="tb" class="ms-2 wr"></span>
+                        </div>
+                    </div>
+                
+                
+                
+                    <script>
+                        $(document).ready(function()
+                        {
+                            var name= $("#name");
+                            var nametb= $("#nametb");
+                            function ktname()
+                            {
+                                var regex= /^([A-Z]{1}[a-z]{0,7})(\s[A-Z]{1}[a-z]{0,7})*$/;
+                                if(name.val()=== '')
+                                {
+                                    nametb.html("Hãy để lại tên của bạn.");
+                                    return false;
+                                }
+                                if(!regex.test(name.val()))
+                                {
+                                    nametb.html("Hãy nhập đầy đủ họ tên của bạn với chữ cái đầu viết hoa.");
+                                    return false;
+                                }
+                                nametb.html('&nbsp;');
+                                return true;
+                            }
+                            name.blur(ktname);
+                
+                            var email= $("#email");
+                            var emailtb= $("#emailtb");
+                            function ktemail()
+                            {
+                                var regex= /^[A-Za-z0-9.@._%+-]+@gmail\.com$/;
+                                if(email.val()=== '')
+                                {
+                                    emailtb.html("Hãy để lại email của bạn.");
+                                    return false;
+                                }
+                                if(!regex.test(email.val()))
+                                {
+                                    emailtb.html("Hãy nhập đúng định dạng ví dụ abc4@gmail.com");
+                                    return false;
+                                }
+                                emailtb.html('&nbsp;');
+                                return true;
+                            }
+                            email.blur(ktemail);
+                
+                            var phanhoi= $("#phanhoi");
+                            var phanhoitb= $("#phanhoitb");
+                            function ktphanhoi()
+                            {
+                                if(phanhoi.val()=== '')
+                                {
+                                    phanhoitb.html("Hãy để lời nhắn cho OSKITCHEN.");
+                                    return false;
+                                }
+                                phanhoitb.html('&nbsp;');
+                                return true;
+                            }
+                            phanhoi.blur(ktphanhoi);
+                
+                            var time;
+                            function kttime()
+                            {
+                                var today= new Date();
+                                var date= today.getDate();
+                                var month= today.getMonth()+1;
+                                var year= today.getFullYear();
+                                var hours= today.getHours();
+                                var minutes= today.getMinutes();
+                                var seconds= today.getSeconds();
+                                time= date+"/"+month+"/"+year+" - "+hours+":"+minutes+":"+seconds;
+                            }
+                
+                            $("#guingay").click(function()
+                            {
+                                if(!ktphanhoi() || !ktname() || !ktemail())
+                                {
+                                    $("#tb").html("Vui lòng nhập đầy đủ thông tin.");
+                                    return false;
+                                }
+                                $("#tb").html("Locks good!");
+                                $("#noidungphanhoi").css("display", "block");
+                                $("#nameht").html(name.val());
+                                $("#phanhoiht").html(phanhoi.val());
+                                kttime();
+                                $("#time").html('<i class="fa-regular fa-clock me-4"></i>'+time);
+                                return true;
+                            });
+                        });
+                    </script>
+                </div>
+                
+            <div class="col-lg-4 " >
+                <aside>
+                    <div class="row">
+                        <div class="col">
+                       
+                            <div class="row justify-content-center ms-2" >
+                                <div class="col-md">
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class="row">
+                                                <div class="col-1"><i class="fa-solid fa-signal"></i></div>
+                                                <div class="col-8"><h4 style="font-family: 'Courier New', Courier, monospace"><b>AUTHOR</b></h4></div>
+                                                <div class="col-1"><i class="fa-brands fa-facebook-f"></i></div>
+                                                <div class="col-1"><i class="fa-solid fa-moon"></i></div>
+                                                <div class="col-1"><i class="fa-solid fa-battery-full"></i></div>
+                                                <center><hr style="width: 80px"></center>
+                                                
+                                            </div>
+
+                                            <div class="row">
+                                            <div class="hover01 column">
+                                                <div>
+                                                    <figure><img class="img-fluid" style="border-radius: 360px" src="../img/Author.jpg" alt=""></figure>
+                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="row text-center"><p>Căn Bếp nhà OSKITCHEN. Góc nhỏ mày mò chia sẻ công thức nấu ăn, làm bánh. Chia sẻ tình yêu gia đình, bếp, vườn, chụp ảnh,...</p></div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            <div class="row text-center mt-3">
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col">
+                                            <h4 style="font-family: 'Courier New', Courier, monospace"><b>LIÊN HỆ VỚI TÔI</b></h4>
+                                            <center><hr style="width: 80px"></center>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-3">
+                                        <div class="col">
+                                            <div class="row">
+                                                <div class="col-2"></div>
+                                                <div class="col-1 alh"><a href="https://www.facebook.com/login/" style="color: black"><i class="fa-brands fa-facebook-f"></i></a> </div>
+                                                <div class="col-1"></div>
+                                                <div class="col-1 alh"><a href="https://www.instagram.com/accounts/login/" style="color: black"><i class="fa-brands fa-instagram"></i></a></div>
+                                                <div class="col-1"></div>
+                                                <div class="col-1 alh"><a href="https://www.youtube.com/" style="color: black"><i class="fa-brands fa-youtube"></i></a> </div>
+                                                <div class="col-1"></div>
+                                                <div class="col-1 alh"><a href="mailto:sangc0020@gmail.com" style="color: black"><i class="fa-regular fa-envelope"></i></a> </div>
+                                                <div class="col-3"></div>
+                                            </div>
+                                         </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row text-center mt-5">
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col">
+                                            <h4 style="font-family: 'Courier New', Courier, monospace"><b>BÀI ĐĂNG NỔI BẬT</b></h4>
+                                            <center><hr style="width: 80px"></center>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class = "row">
+                                                <div class = "tdimension24">
+                                                  <a href = "./Banhmichaca.html"> </a>
+                                                </div>
+                                            </div>
+                                            <a class="nav-link" style="color: black" href="./Banhmichaca.html"><h5>CÁCH LÀM BÁNH MÌ CHẢ CÁ NGON TẠI NHÀ</h5></a>
+                                            <p>March 24, 2024</p>
+                                            <hr>
+                                        </div>
+                                    </div>
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./Suadaunanh.html"><h6>CÁCH LÀM SỮA ĐẬU NÀNH NGON - ĐƠN GIẢN TẠI NHÀ</h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./Suadaunanh.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Sữa đậu nành/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./CheBuoi.html"><h6>CÁCH LÀM CHÈ BƯỞI NGON TẠI NHÀ</h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./CheBuoi.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Chè bưởi/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./Chethai.html"><h6>CÁCH LÀM CHÈ THÁI THƠM NGON TẠI NHÀ</h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./Chethai.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Chè thái/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+
+                                    <div class="row p-1">
+                                        <div class="col-8 text-start">
+                                            <a class="nav-link" style="color: black" href="./Suonxaochuangot.html"><h6>CÁCH NẤU SƯỜN XÀO CHUA NGỌT THƠM NGON</h6></a>
+                                            <p>March 24, 2024</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="hover11 column">
+                                                <div>
+                                                  <figure><a href="./Suonxaochuangot.html"><img class="img-fluid" style="border-radius: 4px" src="../img/Sườn sào chua ngọt/h1.jpg" alt=""></a></figure>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <hr>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="row text-center mt-3">
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col">
+                                            <h4 style="font-family: 'Courier New', Courier, monospace"><b>DANH MỤC</b></h4>
+                                            <center><hr style="width: 80px"></center>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/Trang_Chu.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Home</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/congthuc.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Công Thức</p>  <p class="text-end danhmuc">(48)</p></a>
+                                                    <hr>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Banh_ngot_truyen_thong.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Bánh ngọt truyền thống</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Do_uong.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Đồ uống</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Breakfast.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Breakfast</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Mon_chinh.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Món chính</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Mon_trang_mieng.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Món tráng miệng</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                    <div class="row m-0"><a class="nav-link text-start ms-3" style="color: black" href="../HTML/Che.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>  <p class="text-start float-start danhmuc">Chè</p> <p class="text-end danhmuc me-3">(8)</p></a> <hr></div>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/log.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Log</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/contact.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Liên hệ</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0">
+                                                <div class="col">
+                                                    <a class="nav-link" style="color: black" href="../HTML/Site_map.html"><i class="fa-solid fa-angle-right float-start my-1 danhmuc">&nbsp;</i>   <p class="text-start float-start danhmuc">Site map</p>  <p class="text-end danhmuc">(1)</p></a>
+                                                    <hr>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+        
+        
+    </div>
+    <footer class="text-center">
+        <div class="container">
+            <div class="row text-white">
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.facebook.com/login/"><i class="fa-brands fa-facebook-f"></i> <span class="">FACEBOOK</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://twitter.com/login"><i class="fa-brands fa-x-twitter"></i> &nbsp; <span>TWITTER</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://accounts.google.com/login"><i class="fa-brands fa-google-plus-g"></i> <span>GOOGLE&nbsp;+</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.instagram.com/accounts/login/"><i class="fa-brands fa-instagram"></i> <span>INSTAGRAM</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.pinterest.com/login/"><i class="fa-brands fa-pinterest"></i> <span>PINTEREST</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.tumblr.com/login"><i class="fa-brands fa-tumblr"></i> &nbsp;&nbsp; <span>TUMBLR</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i> <span>YOU&nbsp;TUBE</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="mailto:sangc0020@gmail.com"><i class="fa-solid fa-envelope"></i> <span>EMAIL</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href="https://accounts.snapchat.com/accounts/login"><i class="fa-brands fa-snapchat"></i> <span>SNAPCHAT</span></a></div>
+                <hr style="color: rgb(226, 215, 215);  margin-top: 30px">
+            </div>
+            <div class="row mt-3" >
+                <div class="col-3"></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Home</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">About me</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Contact</a></div>
+                <div class="col-3"></div>
+                <p style="font-size: 12px; margin-top: 30px; font-family: cursive; color: rgb(188, 181, 181)">@2024 – OS KITCHEN. All Right Reserved. Designed and Developed by Đỗ Kiều Oanh & Cao Hoài Sang.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

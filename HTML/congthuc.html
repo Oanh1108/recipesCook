@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Công thức</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="javascrip.js" type="text/javascrip"></script>
+    <script src="../HTML/javascrip.js"></script>
+    <link rel="shortcut icon" type="image/png" href="../img/logWeb3.png"/>
+    <style>
+        .menu{
+            text-decoration: none;
+        }
+
+
+
+        
+    </style>
+</head>
+
+<body>
+    
+    <nav id="nav1" class="fixed-top">
+        <div class="container-fluid" >       
+            <div class="row">
+                    <ul class="nav justify-content-center menu w-100">
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Trang_Chu.html">Home</a></li>
+                        <li class="nav-item m-0">
+                            <div class="" id="menu">
+                                <ul>
+                                    <li><a class="nav-link" href="#" style="background-color: #303030; border-radius: 10px 0px 10px 0px">Recipes</a>
+                                        <ul class="sub-menu ms-0" style="width: 180px; padding: 0px; text-align: left; background-color: #171615; border-radius: 0px 0px 10px 10px; box-shadow: -6px 6px 4px rgb(75, 70, 70)">
+                                            <li><a href="../HTML/Banh_ngot_truyen_thong.html">Bánh Ngọt</a></li>
+                                            <li><a href="../HTML/Breakfast.html">Breakfast</a></li>
+                                            <li><a href="../HTML/Mon_chinh.html">Món Chính</a></li>
+                                            <li><a href="../HTML/Mon_trang_mieng.html">Tráng Miệng</a></li>
+                                            <li><a href="../HTML/Do_uong.html">Đồ Uống</a></li>
+                                            <li><a href="../HTML/Che.html">Chè</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/log.html">Log</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/login.html">Log in</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Site_map.html">Sitemap</a></li>
+                        <li class="nav-item mt-2" style="display: inline-block"><input id="search" type="search" placeholder="Searching..." onkeyup="timkiem()"> <a href="#search"><i class="fa-solid fa-magnifying-glass text-white"></i></a>
+                            <ul id="myMenu" class="sub-menu ms-0">
+        
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="" onclick="hienthigiohang(event)"><i id="gio" class="fa-solid fa-bag-shopping"></i></a></li>
+                    </ul>
+            </div>         
+        </div>
+    </nav>
+
+    
+    
+    <div class="container-sm " style="font-family: cursive; margin-top: 80px;">
+        <div class="row ">
+            <div class="col-lg-12">
+                <section>
+                    <div class="row mb-3 text-center"><h2 style="background-color: #171615; color: white; width: 100%; border-radius: 10px 0px 10px 0px; font-family: 'Courier New', Courier, monospace; font-weight: bold">Tổng hợp tất cả công thức nấu ăn</h2></div>
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Bánh pía sầu riêng/h1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh pía</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh Pía Sầu Riêng Đậu Xanh, đặc sản Sóc Trăng, là sự kết hợp độc đáo giữa bánh Trung Thu và nguyên liệu địa phương. Vị ngọt bùi ,...</p>
+                                    <a href="./Banhpia.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Bánh cam/h1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh cam</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh cam là một loại bánh ngọt truyền thống của Việt Nam và gắn liền với tuổi trẻ của nhiều người. Bánh có hình tròn, màu vàng...</p>
+                                    <a href="./Banhcam.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Sinh tố dâu/h1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Sinh tố dâu</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Sinh tố dâu tây là thức uống thơm ngon, bổ dưỡng và dễ làm tại nhà. Vào những ngày hè nóng bức, còn gì tuyệt vời hơn khi được thưởng...</p>
+                                    <a href="./SinhToDau.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Bánh flan/h1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh flan</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh flan, hay còn gọi là bánh lăng hoặc caramen, là một món tráng miệng được yêu thích bởi hương vị thơm ngon, mềm mịn và béo ...</p>
+                                    <a href="./Banhflan.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Đậu hủ nhồi thịt sốt cà chua/h1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Đậu hủ nhồi thịt sốt cà chua</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Đậu hũ nhồi thịt sốt cà chua là món ăn dân dã quen thuộc trong bữa cơm gia đình Việt Nam. Món ăn có sự kết hợp hài hòa giữa vị béo ...</p>
+                                    <a href="./Dauhunhoithit.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Bánh ít/h1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh ít</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh ít nhân dừa là một loại bánh truyền thống của miền Nam Việt Nam, đặc biệt phổ biến ở các tỉnh miền Tây. Bánh có hình chóp...</p>
+                                    <a href="./Banhit.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/canhchua.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Canh chua</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Canh chua cá lóc là món ăn dân dã quen thuộc trong mâm cơm gia đình Việt Nam, đặc biệt là ở miền Nam. Món ăn mang hương vị chua thanh,... </p>
+                                    <a href="./Canhchua.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/banhre.png" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh rế</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh rế là một món bánh đặc sản của nhiều địa phương ở Việt Nam, nổi tiếng nhất là Phan Thiết, Phan Rang, Sóc Trăng và Bình Định... </p>
+                                    <a href="./Banhre.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chetroinuoc.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè trôi nước</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè trôi nước là món ăn truyền thống của Việt Nam, thường được nấu vào dịp Tết Hàn Thực (mùng 3 tháng 3 âm lịch) và Tết Đoan Ngọ...</p>
+                                    <a href="./Chetroinuoc.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/ga.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Gà xào xả ớt</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 20244</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Gà xào sả ớt là món ăn quen thuộc trong bữa cơm gia đình Việt Nam. Món ăn có vị cay nồng của ớt, thơm nồng của sả, vị ngọt của thịt gà...</p>
+                                    <a href="./Gaxaoxaot.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/kem.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Kem sầu riêng</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Kem sầu riêng là món tráng miệng được yêu thích bởi hương vị béo ngậy, thơm lừng đặc trưng của sầu riêng. Món kem này có thể được...</p>
+                                    <a href="./KemSâuRiêng.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/mi.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Mì xào bò</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text"> Mì xào bò là món ăn quen thuộc trong bữa cơm gia đình Việt Nam. Món ăn này được yêu thích bởi hương vị thơm ngon, đậm đà và...</p>
+                                    <a href="./Mixaobo.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/sddau.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Soda dâu tằm</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Soda dâu tằm là món thức uống thanh mát, chua ngọt và có màu tím bắt mắt. Món này được làm từ những nguyên liệu đơn giản như...</p>
+                                    <a href="./SodaDauTam.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/supcua.webp" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Súp cua</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Súp cua là món ăn quen thuộc và được yêu thích bởi hương vị thơm ngon, thanh đạm và dễ ăn. Món ăn này thường được dùng làm món ăn...</p>
+                                    <a href="./Supcua.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/sxcn.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Sườn sào chua ngọt</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Sườn chua ngọt là một món ăn đặc trưng của ẩm thực miền Nam Việt Nam, thuộc hàng món ăn dân dã nhưng lại rất ngon 
+                                        ...</p>
+                                    <a href="./Suonxaochuangot.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/sc.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Sữa chua</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Sữa chua là món ăn được làm từ sữa bò, sữa dê hoặc sữa động vật khác đã được lên men bởi vi khuẩn có lợi. Sữa chua có vị chua thanh
+                                        ...</p>
+                                    <a href="./Suachua.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/sandwich.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Sandwich trứng mayonaise</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Sandwich trứng sốt mayonnaise là một món ăn sáng phổ biến, được yêu thích bởi hương vị thơm ngon, dễ làm và đầy đủ dinh dưỡng. Món
+                                        ...</p>
+                                    <a href="./Sandwich trứng mayonaise.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/sdn.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Sữa đậu nành</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Sữa đậu nành là một thức uống được làm từ hạt đậu nành, có vị thơm ngon, béo ngậy và giàu dinh dưỡng. Sữa đậu nành được sử dụng phổ biến ở Việt Nam ...</p>
+                                    <a href="./Suadaunanh.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/trachanh.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Trà chanh hoa đậu biếc</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Trà chanh hoa đậu biếc là một thức uống ngon miệng và đầy màu sắc được làm từ hoa đậu biếc, chanh và đường. Nước hoa đậu biếc
+                                        ...</p>
+                                    <a href="./Trachanhhoadaubiec.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Chè_bà_ba1.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè bà ba</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè bà ba là món chè truyền thống của miền Nam Việt Nam, được yêu thích bởi hương vị thanh mát, ngọt dịu và sự kết hợp hài hòa... </p>
+                                    <a href="./CheBaBa.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/banhbao.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh bao nhân thịt</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh bao nhân thịt trứng là món ăn kết hợp hoàn hảo giữa vị béo ngậy của trứng, vị đậm đà của thịt và vị mềm mại của vỏ bánh. Món ăn này
+                                        ...</p>
+                                    <a href="./Banhbaonhanthittrung.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/banhtaiyen.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh tai yến</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh tai yến là một loại bánh truyền thống của Việt Nam, và còn là một trong những đặc sản miền Tây sông nước. Bánh này được ưa chuộng...</p>
+                                    <a href="./BanhTaiYen.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/comrangtrung.webp" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Cơm rang trứng</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Cơm rang trứng là món ăn dân dã, quen thuộc với mọi gia đình Việt Nam. Món ăn này được chế biến từ những nguyên liệu đơn giản, dễ
+                                        ...</p>
+                                    <a href="./Comrangtrung.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chebuoi.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè bưởi</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè bưởi là món chè thanh mát, độc đáo với vị ngọt thanh từ cùi bưởi, vị béo ngậy từ nước cốt dừa và bùi bùi từ đậu xanh. Món chè này có 
+                                        ...</p>
+                                    <a href="./CheBuoi.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/sdvq.webp" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Soda Việt Quất</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Soda việt quất là một thức uống giải khát sảng khoái và ngon miệng được làm từ nước soda, việt quất và các nguyên liệu khác...</p>
+                                    <a href="./SodaVietQuat.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/cadieuhong.webp" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Cá diêu hồng chiên nước mắm</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Cá diêu hồng chiên nước mắm là món ăn quen thuộc trong bữa cơm gia đình Việt Nam. Món ăn có vị mặn ngọt hài hòa, cá giòn rụm bên...</p>
+                                    <a href="./CaDieuHongchiennuocmam.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/traxoai.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Trà xoài</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Trà xoài ngâm là một thức uống ngon miệng và sảng khoái, hoàn hảo cho những ngày hè nóng bức. Món trà này được làm từ trà xanh
+                                        ...</p>
+                                    <a href="./Traxoaingam.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chethai.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè thái</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè Thái là món chè được nhiều người yêu thích bởi hương vị thơm ngon, mát lạnh và cách chế biến đơn giản. Món chè này được làm từ...</p>
+                                    <a href="./Chethai.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Trà mận/h1.webp" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Trà mận</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Trà mận là thức uống được yêu thích bởi hương vị chua ngọt thanh mát, đặc biệt phù hợp cho những ngày hè nóng bức. Món trà này
+                                        ...</p>
+                                    <a href="./TraMan.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/banhtrungthu.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh trung thu dẻo nhân sữa dừa </b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh trung thu dẻo nhân sữa dừa là một trong những loại bánh trung thu được yêu thích nhất hiện nay. Bánh mang hương vị thơm ngon, 
+                                        ...</p>
+                                    <a href="./Banhtrungthu.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/banhbo.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh bò </b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh bò rễ tre đủ màu là một loại bánh đặc sản của miền Tây Nam Bộ, được yêu thích bởi hương vị thơm ngon, béo ngậy và màu sắc bắt mắt.
+                                        ...</p>
+                                    <a href="./Banhbo.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/banhday.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh dày </b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh dày là một loại bánh truyền thống lâu đời của Việt Nam, gắn liền với truyền thuyết Lang Liêu và vua Hùng thứ 6. Bánh có hình tròn, màu trắng 
+                                       ...</p>
+                                    <a href="./Banhday.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/sinhtobo.jpeg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Sinh tố bơ </b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Sinh tố bơ là một thức uống được yêu thích bởi nhiều người bởi hương vị thơm ngon, béo ngậy và giàu dinh dưỡng. Sinh tố bơ có thể được làm từ nhiều
+                                        ...</p>
+                                    <a href="./Sinhtobo.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/nuocepduahau.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Nước ép dưa hấu</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Nước ép dưa hấu là một thức uống được yêu thích bởi nhiều người bởi hương vị thơm ngon, thanh mát và giải nhiệt tốt. 
+                                        ...</p>
+                                    <a href="./Nuocepduahau.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/nuocepcarot.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Nước ép cà rốt</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Nước ép cà rốt là một thức uống được yêu thích bởi nhiều người bởi hương vị thơm ngon, dễ uống và mang lại nhiều lợi ích cho sức khỏe, đặc biệt là 
+                                        ...</p>
+                                    <a href="./Nuocepcarot.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chaosuon.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Cháo sườn</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Cháo sườn là một món ăn dân dã, quen thuộc trong đời sống ẩm thực của người Việt Nam. Món cháo sườn được yêu thích bởi hương vị thơm ngon
+                                        ...</p>
+                                    <a href="./Chaosuon.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Miquang.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Mì quảng</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Mì Quảng là một món ăn đặc sản nổi tiếng của vùng đất Quảng Nam, Đà Nẵng. Món ăn này không chỉ thu hút du khách bởi hương vị thơm ngon, đậm đà
+                                        ...</p>
+                                    <a href="./MiQuang.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/banhmi.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Bánh mì chả cá</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Bánh mì chả cá là một món ăn sáng phổ biến ở Việt Nam, đặc biệt là ở Hà Nội và Hải Phòng. Món ăn này được yêu thích bởi hương vị thơm ngon, đậm đà
+                                        ...</p>
+                                    <a href="./Banhmichaca.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chalui.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chả lụi Lagi</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chả lụi Lagi là món ăn đặc sản nổi tiếng của thị xã Lagi, tỉnh Bình Thuận. Món ăn này thu hút thực khách bởi hương vị thơm ngon, đậm đà và 
+                                        ...</p>
+                                    <a href="./Chalui.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Trungkho.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Trứng kho nước tương</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Trứng kho nước tương là món ăn dân dã nhưng vô cùng hấp dẫn và quen thuộc trong bữa cơm gia đình Việt. Món ăn này có hương vị đậm đà, thơm ngon 
+                                        ...</p>
+                                    <a href="./TrungKho.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Canhcaithao.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Canh cải thảo</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Canh cải thảo là món ăn thanh mát, bổ dưỡng và dễ làm, phù hợp cho bữa cơm gia đình trong những ngày hè nóng bức. Món canh này có vị ngọt thanh từ 
+                                        ...</p>
+                                    <a href="./CanhCaiThao.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Raucauladua.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Rau câu lá dứa</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Rau câu lá dứa là món tráng miệng quen thuộc trong mâm cơm Việt Nam, đặc biệt là vào những ngày hè nóng bức. Món ăn này không chỉ thanh mát
+                                        ...</p>
+                                    <a href="./RauCauLaDua.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/thanhduanontuoi.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Thạch dừa non tươi</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Thạch dừa non tươi là một món ăn vặt được yêu thích bởi hương vị thanh mát, giòn dai và giá cả bình dân. Món ăn này được làm từ cùi dừa non, được  
+                                        ...</p>
+                                    <a href="./ThachDuaNonTuoi.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/PanacotaXoai.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Pana cotta xoài</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Panna Cotta là món tráng miệng nổi tiếng của Ý với hương vị béo ngậy, thơm ngon, kết hợp cùng sốt xoài thanh mát, tạo nên sự hòa quyện hoàn hảo
+                                        ...</p>
+                                    <a href="./PanaCottaXoai.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Chebanhlot.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè bánh lọt</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè bánh lọt là món chè dân dã nhưng vô cùng hấp dẫn, quen thuộc trong những ngày hè nóng bức ở Việt Nam. Món chè này có hương vị 
+                                        ...</p>
+                                    <a href="./CheBanhLot.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/Chemeden.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè mè đen</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè mè đen là món chè dân dã nhưng vô cùng bổ dưỡng và quen thuộc trong những ngày hè nóng bức ở Việt Nam. Món chè này có hương vị thanh mát
+                                        ...</p>
+                                    <a href="./CheMeDen.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/CheKhucBach.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè khúc bạch</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè Khúc Bạch là món tráng miệng nổi tiếng của Việt Nam với hương vị thanh mát, béo ngậy, kết hợp cùng trái cây tươi ngon, tạo nên sự hòa 
+                                        ...</p>
+                                    <a href="./CheKhucBach.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card">
+                                <div class="hover13 column">
+                                    <div>
+                                        <figure><img src="../img/chexoai.jpg" class="card-img-top w-100" style="height: 250px;" alt="..."></figure>
+                                    </div>
+                                </div>
+                                <div class="card-body naungay">
+                                    <h5 class="card-title text-center"><b>Chè xoài nếp lá cẩm</b></h5>
+                                    <p class="text-center"> <a href="./Trang_Chu.html" class="menu">by OSKITCHEN</a> | March 24, 2024</p>
+                                    <center><hr class="justify-content-center" style="width: 80px"></center>
+                                    <p class="card-text">Chè Xoài Nếp Cẩm là món chè độc đáo, kết hợp vị ngọt thanh của xoài, dẻo thơm của nếp cẩm và béo ngậy của nước cốt dừa, tạo nên hương vị
+                                        ...</p>
+                                    <a href="./CheXoaiNepCam.html" class="btn btn-primary">Nấu Ngay</a>
+                                    <button class="btn" type="button" style="float: right" onclick="themvaogiohang(this)"><i class="fa-regular fa-bookmark"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+
+           
+        </div>
+        
+        
+    </div>
+    <footer class="text-center">
+        <div class="container">
+            <div class="row text-white">
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-facebook-f"></i> <span class="">FACEBOOK</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-x-twitter"></i> &nbsp; <span>TWITTER</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-google-plus-g"></i> <span>GOOGLE&nbsp;+</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-instagram"></i> <span>INSTAGRAM</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-pinterest"></i> <span>PINTEREST</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-tumblr"></i> &nbsp;&nbsp; <span>TUMBLR</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-youtube"></i> <span>YOU&nbsp;TUBE</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-solid fa-envelope"></i> <span>EMAIL</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-snapchat"></i> <span>SNAPCHAT</span></a></div>
+                <hr style="color: rgb(226, 215, 215);  margin-top: 30px">
+            </div>
+            <div class="row mt-3" >
+                <div class="col-3"></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Home</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">About me</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Contact</a></div>
+                <div class="col-3"></div>
+                <p style="font-size: 12px; margin-top: 30px; font-family: cursive; color: rgb(188, 181, 181)">@2024 – OS KITCHEN. All Right Reserved. Designed and Developed by Đỗ Kiều Oanh & Cao Hoài Sang.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Log</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" type="image/png" href="../img/logWeb3.png"/>
+    <script src="javascrip.js" type="text/javascrip"></script>
+    <script src="../HTML/javascrip.js"></script>
+    <style>
+        #guingay
+        {
+            width: 140px;
+            height: 40px;
+            border-radius: 10px;
+            border: none;
+            background-color: rgb(225, 166, 166);
+            color: rgb(48, 132, 66);
+            margin-bottom: 20px
+        }
+        #guingay:hover
+        {
+            background-color: rgb(247, 115, 115);
+            transition: 4s;
+            color: white;
+        }
+        #phanhoi
+        {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            border: solid 1px rgb(214, 178, 178);
+            outline: none;
+            border-radius: 4px;
+        }
+        #phanhoi:focus
+        {
+            border: solid 1px rgb(220, 144, 144);
+            background-color: rgb(245, 232, 232);
+            transition: 4s;
+            color: rgb(48, 132, 66);;
+        }
+
+        #name, #email
+        {
+            border: solid 1px rgb(214, 178, 178);
+            
+            border-radius: 4px;
+        }
+        #name:focus
+        {
+            border: solid 1px rgb(220, 144, 144);
+            background-color: rgb(245, 232, 232);
+            transition: 4s;
+            color: rgb(48, 132, 66);
+        }
+        #email:focus
+        {
+            border: solid 1px rgb(220, 144, 144);
+            background-color: rgb(245, 232, 232);
+            transition: 4s;
+            color: rgb(48, 132, 66);
+        }
+
+        .wr
+        {
+            color: rgb(229, 201, 140);
+        }
+    </style>
+</head>
+
+<body>
+    
+    <nav id="nav1" class="fixed-top">
+        <div class="container-fluid" >
+            <div class="row">
+                    <ul class="nav justify-content-center menu w-100">
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Trang_Chu.html">Home</a></li>
+                        <li class="nav-item m-0">
+                            <div class="" id="menu">
+                                <ul>
+                                    <li><a class="nav-link" href="../HTML/congthuc.html">Recipes</a>
+                                        <ul class="sub-menu ms-0" style="width: 180px; padding: 0px; text-align: left; background-color: #171615; border-radius: 0px 0px 10px 10px; box-shadow: -6px 6px 4px rgb(75, 70, 70)">
+                                            <li><a href="../HTML/Banh_ngot_truyen_thong.html">Bánh Ngọt</a></li>
+                                            <li><a href="../HTML/Breakfast.html">Breakfast</a></li>
+                                            <li><a href="../HTML/Mon_chinh.html">Món Chính</a></li>
+                                            <li><a href="../HTML/Mon_trang_mieng.html">Tráng Miệng</a></li>
+                                            <li><a href="../HTML/Do_uong.html">Đồ Uống</a></li>
+                                            <li><a href="../HTML/Che.html">Chè</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/log.html" style="background-color: #303030; border-radius: 10px 0px 10px 0px">Log</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/login.html">Log in</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Site_map.html">Sitemap</a></li>
+                        <li class="nav-item mt-2" style="display: inline-block"><input id="search" type="search" placeholder="Searching..." onkeyup="timkiem()"> <a href="#search"><i class="fa-solid fa-magnifying-glass text-white"></i></a>
+                            <ul id="myMenu" class="sub-menu ms-0">
+        
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="" onclick="hienthigiohang(event)"><i id="gio" class="fa-solid fa-bag-shopping"></i></a></li>
+                    </ul>
+            </div>         
+        </div>
+    </nav>
+
+    
+
+    <div class="container-sm mt-5" style="font-family: cursive">
+        <section style="margin-left: 160px; width: 70%">
+            <div class="row">
+                <div class="col-lg mt-4" >
+                    <h2 class="mt-1 ps-2 pt-1" style="background-color: #171615; color: white; width: 100%; border-radius: 10px 0px 10px 0px; font-family: 'Courier New', Courier, monospace; font-weight: bold">KHÁM PHÁ THẾ GIỚI NẤU ĂN của OSKITCHEN</h2>
+                </div>
+            </div>
+            <div class="row mt-4 pb-4" style="border-bottom: solid 1px rgb(176, 158, 158)">
+                <div class="col-lg">
+                    <h3><i style="color: rgb(226, 176, 90)" class="fa-solid fa-cookie-bite mb-2"></i>&nbsp;<span style="color:  rgb(48, 132, 66)">Giới thiệu về OSKITCHEN</span></h3>
+                    <p>Xin chào mọi người! Chúng mình là OSKITCHEN, những người yêu thích nấu ăn và mong muốn chia sẻ niềm đam mê ẩm thực của mình với mọi người. Sinh ra và lớn lên tại Tiền Giang và TP.HCM, việc nấu ăn không chỉ là một kỹ năng mà còn là một phần không thể thiếu của cuộc sống hàng ngày của chúng mình.</p>
+                    <h3><i style="color: rgb(226, 176, 90)" class="fa-solid fa-cookie-bite mt-4 mb-xl-2"></i>&nbsp;<span style="color:  rgb(48, 132, 66)">Hành trình nấu ăn của chúng mình</span></h3>
+                    <p>Nấu ăn đã trở thành một phần không thể thiếu trong cuộc sống của chúng mình từ khi chúng mình còn nhỏ. Bắt đầu từ những buổi nấu ăn đơn giản cùng gia đình, chúng mình đã dần dần phát triển kỹ năng và sự đam mê của mình trong nấu ăn. Những buổi tối sum họp bên bàn ăn đã trở thành không gian để chúng mình thể hiện sự sáng tạo và tình yêu với ẩm thực.</p>
+                    <h3><i style="color: rgb(226, 176, 90)" class="fa-solid fa-cookie-bite mt-4 mb-2"></i>&nbsp;<span style="color:  rgb(48, 132, 66)">Một chút về sở thích và phong cách nấu ăn của chúng</span></h3>
+                    <p>Chúng mình luôn mê mẩn khám phá những hương vị mới và các phong cách ẩm thực khác nhau từ khắp nơi trên thế giới. Từ món ăn đường phố sôi động đến những món ăn cổ điển thanh lịch, mỗi món ăn đều đại diện cho một phần văn hóa đặc trưng của nơi đó. Phong cách nấu ăn của chúng mình thường kết hợp giữa những hương vị truyền thống và sự sáng tạo, tạo ra những trải nghiệm ẩm thực độc đáo và thú vị.</p>
+                    <h3><i style="color: rgb(226, 176, 90)" class="fa-solid fa-cookie-bite mt-4 mb-2"></i>&nbsp;<span style="color:  rgb(48, 132, 66)">Những thất bại và bài học</span></h3>
+                    <p>Nấu ăn không phải lúc nào cũng suôn sẻ, và chúng mình đã trải qua không ít thất bại trong quá trình nấu ăn. Từ những món ăn cháy đen đến những lần lựa chọn nguyên liệu không đúng, mỗi thất bại đều mang lại cho chúng mình một bài học quý báu và khuyến khích chúng mình không ngừng nỗ lực và cải thiện.</p>
+                    <h3><i style="color: rgb(226, 176, 90)" class="fa-solid fa-cookie-bite mt-4 mb-2"></i>&nbsp;<span style="color:  rgb(48, 132, 66)">Lời cuối</span>&nbsp;<i style="color: rgb(202, 131, 131)" class="fa-solid fa-heart-circle-check"></i></h3>
+                    <p>Hy vọng rằng bạn đã thấy thú vị với hành trình của chúng mình trong thế giới nấu ăn. Hãy cùng chúng mình khám phá và chia sẻ niềm đam mê này, và chúng ta sẽ tạo ra những kỷ niệm ẩm thực đáng nhớ cùng nhau!</p>
+                </div>
+            </div>
+            <div id="noidungphanhoi" class="row  mt-4 pb-4" style="border-bottom: solid 1px rgb(176, 158, 158); display: none">
+                <div class="row">
+                    <h2 id="tieude" style="color:  rgb(48, 132, 66)"><i style="color: rgb(192, 128, 128)" class="fa-solid fa-heart-circle-plus"></i>&nbsp;Phản hồi</h2>
+                    <div class="row">
+                        <div class="col-1">
+                            <img src="../img/dog.webp" alt="" style="width: 70px; height: 70px; border-radius: 90px">
+                        </div>
+                        <div class="col-11">
+                            <div id="nameht" class="col-12"><b></b></div>
+                            <div id="time" class="col-12" style="color: rgb(229, 169, 105); font-size: 12px"></div>              
+                            <div id="phanhoiht" class="col-12 mt-2"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-lg">
+                    <h2 style="color:  rgb(48, 132, 66)"><i style="color: rgb(192, 128, 128)" class="fa-solid fa-hand-holding-heart"></i>&nbsp;Phản hồi tới OSKITCHEN</h2>
+                    <textarea id="phanhoi" name="" id="" cols="96" rows="4" placeholder="Viết cho OSKITCHEN"></textarea>
+                    <span id="phanhoitb"  class="wr">&nbsp;</span>
+                    <div class="row w-100">
+                        <div class="col-lg-6">
+                            <input id="name" type="text" placeholder="Name" class="form-control">
+                            <span id="nametb"  class="wr">&nbsp;</span>
+                        </div>
+                        <div class="col-lg-6 p-0">
+                            <input id="email" type="email" placeholder="Email" class="form-control">
+                            <span id="emailtb" class="wr">&nbsp;</span>
+                        </div>
+                    </div>
+                    <input id="guingay" type="button" value="Gửi ngay"> <span id="tb" class="ms-2 wr"></span>
+                </div>
+            </div>
+
+
+
+            <script>
+                $(document).ready(function()
+                {
+                    var name= $("#name");
+                    var nametb= $("#nametb");
+                    function ktname()
+                    {
+                        var regex= /^([A-Z]{1}[a-z]{0,7})(\s[A-Z]{1}[a-z]{0,7})*$/;
+                        if(name.val()=== '')
+                        {
+                            nametb.html("Hãy để lại tên của bạn.");
+                            return false;
+                        }
+                        if(!regex.test(name.val()))
+                        {
+                            nametb.html("Hãy nhập đầy đủ họ tên của bạn với chữ cái đầu viết hoa.");
+                            return false;
+                        }
+                        nametb.html('&nbsp;');
+                        return true;
+                    }
+                    name.blur(ktname);
+
+                    var email= $("#email");
+                    var emailtb= $("#emailtb");
+                    function ktemail()
+                    {
+                        var regex= /^[A-Za-z0-9.@._%+-]+@gmail\.com$/;
+                        if(email.val()=== '')
+                        {
+                            emailtb.html("Hãy để lại email của bạn.");
+                            return false;
+                        }
+                        if(!regex.test(email.val()))
+                        {
+                            emailtb.html("Hãy nhập đúng định dạng ví dụ abc4@gmail.com");
+                            return false;
+                        }
+                        emailtb.html('&nbsp;');
+                        return true;
+                    }
+                    email.blur(ktemail);
+
+                    var phanhoi= $("#phanhoi");
+                    var phanhoitb= $("#phanhoitb");
+                    function ktphanhoi()
+                    {
+                        if(phanhoi.val()=== '')
+                        {
+                            phanhoitb.html("Hãy để lời nhắn cho OSKITCHEN.");
+                            return false;
+                        }
+                        phanhoitb.html('&nbsp;');
+                        return true;
+                    }
+                    phanhoi.blur(ktphanhoi);
+
+                    var time;
+                    function kttime()
+                    {
+                        var today= new Date();
+                        var date= today.getDate();
+                        var month= today.getMonth()+1;
+                        var year= today.getFullYear();
+                        var hours= today.getHours();
+                        var minutes= today.getMinutes();
+                        var seconds= today.getSeconds();
+                        time= date+"/"+month+"/"+year+" - "+hours+":"+minutes+":"+seconds;
+                    }
+
+                    $("#guingay").click(function()
+                    {
+                        if(!ktphanhoi() || !ktname() || !ktemail())
+                        {
+                            $("#tb").html("Vui lòng nhập đầy đủ thông tin.");
+                            return false;
+                        }
+                        $("#tb").html("Locks good!");
+                        $("#noidungphanhoi").css("display", "block");
+                        $("#nameht").html(name.val());
+                        $("#phanhoiht").html(phanhoi.val());
+                        kttime();
+                        $("#time").html('<i class="fa-regular fa-clock me-4"></i>'+time);
+                        return true;
+                    });
+                });
+            </script>
+        </section>
+
+
+            
+        
+        
+        
+    </div>
+    <footer class="text-center">
+        <div class="container">
+            <div class="row text-white">
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-facebook-f"></i> <span class="">FACEBOOK</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-x-twitter"></i> &nbsp; <span>TWITTER</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-google-plus-g"></i> <span>GOOGLE&nbsp;+</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-instagram"></i> <span>INSTAGRAM</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-pinterest"></i> <span>PINTEREST</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-tumblr"></i> &nbsp;&nbsp; <span>TUMBLR</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-youtube"></i> <span>YOU&nbsp;TUBE</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-solid fa-envelope"></i> <span>EMAIL</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-snapchat"></i> <span>SNAPCHAT</span></a></div>
+                <hr style="color: rgb(226, 215, 215);  margin-top: 30px">
+            </div>
+            <div class="row mt-3" >
+                <div class="col-3"></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Home</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">About me</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="">Contact</a></div>
+                <div class="col-3"></div>
+                <p style="font-size: 12px; margin-top: 30px; font-family: cursive; color: rgb(188, 181, 181)">@2024 – OS KITCHEN. All Right Reserved. Designed and Developed by Đỗ Kiều Oanh & Cao Hoài Sang.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

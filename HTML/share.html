@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Share</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="javascrip.js" type="text/javascrip"></script>
+    <script src="../HTML/javascrip.js"></script>
+    <link rel="shortcut icon" type="image/png" href="../img/logWeb3.png"/>
+    <style>
+        #video_background
+        {
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        height: auto;
+        z-index: -1000;
+        overflow: hidden;
+        }
+
+        #nen
+        {
+            width: 400px;
+            height: 200px;
+            border-radius: 2px 14px 2px 14px;
+            
+            margin-top: 280px;
+            margin-left: 60px;
+            background-color: rgba(27, 25, 25, 0.749);
+            color: rgb(229, 201, 140);
+            padding: 8px;
+            text-align: center;
+        }
+
+
+        #lk
+        {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        position: absolute;
+        top: 60%;
+        left: 38%;
+        transform: translate(-50%, -50%);
+        }
+
+        #lk li
+        {
+        list-style: none;
+        margin: 0 15px;
+        }
+
+        #lk li a
+        {
+        position: relative; 
+        display: block;
+        width: 60px;
+        height: 60px;
+        text-align: center;
+        line-height: 63px;
+        background: #333;
+        border-radius: 50%;
+        font-size: 30px;
+        color: #666;
+        transition: .5s;
+        }
+
+        #lk li a::before
+        {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        background: #ffee10;
+        transition: .5s;
+        transform: scale(.9);
+        z-index: -1;
+        }
+
+        #lk li a:hover::before
+        {
+        transform: scale(1.1);
+        box-shadow: 0 0 15px #ffee10;
+        }
+
+        #lk li a:hover
+        {
+        color: #ffee10;
+        box-shadow: 0 0 5px #ffee10;
+        text-shadow: 0 0 5px #ffee10;
+        }
+
+        #viet
+        {
+            border: solid 1px rgb(229, 201, 140);
+            color: rgb(229, 201, 140);
+            width: 180px;
+            height: 48px;
+        }
+
+        #chiase::placeholder
+        {
+            white-space: pre-line;
+        }
+        
+        #viet::before
+        {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        border-radius: 50%;
+        background: #ffee10;
+        transition: .5s;
+        transform: scale(.9);
+        z-index: -1;
+        }
+
+        #viet:hover::before
+        {
+        transform: scale(1.1);
+        box-shadow: 0 0 15px #ffee10;
+        }
+
+        #viet:hover
+        {
+        color: #ffee10;
+        box-shadow: 0 0 5px #ffee10;
+        text-shadow: 0 0 5px #ffee10;
+        }
+
+        .ftb
+        {
+            color: rgb(222, 122, 102);
+            margin-left: 20px;
+        }
+
+        #nen1
+        {
+            width: 600px;
+            height: 80px;
+            margin-left: 820px;
+            margin-top: -400px;
+        }
+
+        #nen1>table
+        {
+            border: none;
+        }
+
+        #nen1>table th
+        {
+            color: rgb(48, 132, 66);
+            background-color: rgba(109, 102, 102, 0.261);
+        }
+
+        #nen1>table td
+        {
+            color: white;
+            background-color: rgba(109, 102, 102, 0.171);
+        }
+        
+
+        
+    </style>
+</head>
+
+<body>
+    
+    <nav id="nav1" class="fixed-top">
+        <div class="container-fluid" >
+            <div class="row">
+                    <ul class="nav justify-content-center menu w-100">
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Trang_Chu.html">Home</a></li>
+                        <li class="nav-item m-0">
+                            <div class="" id="menu">
+                                <ul>
+                                    <li><a class="nav-link" href="../HTML/congthuc.html">Recipes</a>
+                                        <ul class="sub-menu ms-0" style="width: 180px; padding: 0px; text-align: left; background-color: #171615; border-radius: 0px 0px 10px 10px; box-shadow: -6px 6px 4px rgb(75, 70, 70)">
+                                            <li><a href="../HTML/Banh_ngot_truyen_thong.html">Bánh Ngọt</a></li>
+                                            <li><a href="../HTML/Breakfast.html">Breakfast</a></li>
+                                            <li><a href="../HTML/Mon_chinh.html">Món Chính</a></li>
+                                            <li><a href="../HTML/Mon_trang_mieng.html">Tráng Miệng</a></li>
+                                            <li><a href="../HTML/Do_uong.html">Đồ Uống</a></li>
+                                            <li><a href="../HTML/Che.html">Chè</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/log.html">Log</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/login.html" style="background-color: #303030; border-radius: 10px 0px 10px 0px">Log in</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../HTML/Site_map.html">Sitemap</a></li>
+                        <li class="nav-item mt-2" style="display: inline-block"><input id="search" type="search" placeholder="Searching..." onkeyup="timkiem()"> <a href="#search"><i class="fa-solid fa-magnifying-glass text-white"></i></a>
+                            <ul id="myMenu" class="sub-menu ms-0">
+        
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="" onclick="hienthigiohang(event)"><i id="gio" class="fa-solid fa-bag-shopping"></i></a></li>
+                    </ul>
+            </div>         
+        </div>
+    </nav>
+
+    
+    
+    <div class="container-sm mt-5" style="font-family: cursive">
+        <section style="margin-left: 160px; width: 70%">
+            <video id="video_background" preload="auto" autoplay="true" loop="loop" muted volume="0">
+                <source src="../img/background_video3.mp4" type="video/webm"/>
+            </video>
+
+            <div id="nen">
+                <h3 style="margin-bottom: 20px; color: rgb(48, 132, 66); font-family: 'Courier New', Courier, monospace"><b>Hãy cho mọi người nếm thử món ăn của bạn</b></h3>
+                <center><hr style="width: 140px; color: white; margin-bottom: 28px"></center>
+                <button id="viet" type="button" class="btn" data-bs-toggle="modal" data-bs-target="#mymodal"><i class="fa-regular fa-calendar-plus fs-4"></i>&nbsp;&nbsp;Viết món mới</button>
+            </div>
+
+            <div id="nen1">
+                <table class="table table-striped">
+                    <caption class="caption-top">
+                        <h3 style="color: white; font-family: 'Courier New', Courier, monospace">Món ăn của bạn</h3>
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th style="width: 20px">STT</th>
+                            <th style="width: 240px">Tên món</th>
+                            <th>Khẩu phần</th>
+                            <th>Thời gian</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                    <tfoot>
+                        <tr class="p-0">
+                            <td colspan="4" class="text-center p-0" style="color: rgb(48, 132, 66); background-color: rgba(109, 102, 102, 0.261)">Cảm ơn những món ăn của bạn</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="modal fade" id="mymodal">
+                <div class="modal-dialog modal-lg">
+                    <div class="modal-content" >
+
+                        <div class="modal-header">
+                            <div class="col-10">
+                            <h3 class="modal-title">Bạn đã đăng hình món mình nấu ở đây chưa?</h3>
+                            <h5>Chia sẻ với mọi người thành phẩm nấu nướng của bạn nào!</h5>
+                        </div>
+                            <button type="button" class="btn btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <div class="modal-body" style="background-color: rgba(235, 185, 185, 0.322)">
+                            <form action="">
+                                <div class="col-12">
+                                    <input id="tenmon" type="text" placeholder="Tên món: Món canh bí ngon nhất nhà mình" class="w-100 form-control fs-2" style="height: 80px">
+                                    <span id="tenmontb" class="ftb">&nbsp;</span>
+                                </div>
+                                <div class="col-12">
+                                    <input id="chiase" type="text" placeholder="Hãy chia sẻ với mọi người về món này của bạn nhé - ai đã truyền cảm hứng cho bạn, tại sao nó đặc biệt, bạn thích thưởng thức nó như thế nào? Dùng ký tự @ để đề cập đến ai đó." class="w-100 form-control" style="height: 70px">
+                                    <span id="chiasetb" class="ftb">&nbsp;</span>
+                                </div>
+                                <div class="row p-1">
+                                    <div class="col-6"><label for="#khauphan" class="form-label">Khẩu Phần</label><span id="khauphantb" class="ms-2 ftb">&nbsp;</span></div>
+                                    <div class="col-6"><input id="khauphan" type="text" class="form-control" placeholder="Hai người ăn"></div>
+                                </div>
+                                <div class="row mt-2 p-1 pb-4" style="border-bottom: dashed 2px rgb(183, 226, 186)">
+                                    <div class="col-6"><label for="#khauphan" class="form-label">Thời gian nấu</label><span id="thoigiantb" class="ms-2 ftb">&nbsp;</span></div>
+                                    <div class="col-6"><input id="thoigian" type="text" class="form-control" placeholder="1 tiếng 30 phút"></div>
+                                </div>
+
+                                <div class="col-12 mt-2 mb-4">
+                                    <h4><b>Nguyên Liệu</b></h4>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu1" type="text" class="form-control" placeholder="250g bột">
+                                        <span id="nguyenlieu1tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu2" type="text" class="form-control" placeholder="100ml nước">
+                                        <span id="nguyenlieu2tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu3" type="text" class="form-control" placeholder="250g bột">
+                                        <span id="nguyenlieu3tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu4" type="text" class="form-control" placeholder="250g bột">
+                                        <span id="nguyenlieu4tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu5" type="text" class="form-control" placeholder="Phần">
+                                        <span id="nguyenlieu5tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu6" type="text" class="form-control" placeholder="250g bột">
+                                        <span id="nguyenlieu6tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu7" type="text" class="form-control" placeholder="Phần">
+                                        <span id="nguyenlieu7tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row pb-2" style="border-bottom: dashed 2px rgb(183, 226, 186)">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right; color: rgb(240, 184, 158)"><i class="fa-solid fa-stroopwafel"></i></div>
+                                    <div class="col-11">
+                                        <input id="nguyenlieu8" type="text" class="form-control" placeholder="Phần">
+                                        <span id="nguyenlieu8tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mt-2 mb-4">
+                                    <h4><b>Các Bước</b></h4>
+                                </div>
+                                <div class="row mt-2">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right"><b>1</b></div>
+                                    <div class="col-11">
+                                        <div class="col-12">
+                                            <input id="buoc1t" type="text" class="form-control" placeholder="Trộn bột và nước đến khi đặc lại">
+                                        </div>
+                                        <div class="col-12 mt-2">
+                                            <!-- Định nghĩa một input hidden -->
+                                            <input type="file" id="buoc1f" style="display: none;" onchange="previewImage1(event);"/>
+                                            <!-- Sử dụng hình ảnh làm nút -->
+                                            <img id="img1" src="../img/inputimg.jpg" alt="Upload" width="180" height="140" onclick="$('#buoc1f').click();" style="cursor: pointer; border-radius: 6px">
+                                            <script>
+                                                function previewImage1(event) {
+                                                    // Lấy URL của hình ảnh đã chọn
+                                                    let input = event.target;
+                                                    let reader = new FileReader();
+                                                    reader.onload = function(){
+                                                        let dataURL = reader.result;
+                                                        // Gán URL của hình ảnh cho thuộc tính src của hình ảnh bạn muốn hiển thị
+                                                        let imgElement = document.getElementById('img1');
+                                                        imgElement.src = dataURL;
+                                                    };
+                                                    reader.readAsDataURL(input.files[0]);
+                                                };
+                                            </script>
+                                        </div>
+                                        <span id="buoc1tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right"><b>2</b></div>
+                                    <div class="col-11">
+                                        <div class="col-12">
+                                            <input id="buoc2t" type="text" class="form-control" placeholder="Đậy kín hỗn hợp lại và để ở nhiệt độ phòng trong vòng 24-36 tiếng">
+                                        </div>
+                                        <div class="col-12 mt-2">
+                                            <!-- Định nghĩa một input hidden -->
+                                            <input type="file" id="buoc2f" style="display: none;" onchange="previewImage2(event);"/>
+                                            <!-- Sử dụng hình ảnh làm nút -->
+                                            <img id="img2" src="../img/inputimg.jpg" alt="Upload" width="180" height="140" onclick="$('#buoc2f').click();" style="cursor: pointer; border-radius: 6px">
+                                            <script>
+                                                function previewImage2(event) {
+                                                    // Lấy URL của hình ảnh đã chọn
+                                                    let input = event.target;
+                                                    let reader = new FileReader();
+                                                    reader.onload = function(){
+                                                        let dataURL = reader.result;
+                                                        // Gán URL của hình ảnh cho thuộc tính src của hình ảnh bạn muốn hiển thị
+                                                        let imgElement = document.getElementById('img2');
+                                                        imgElement.src = dataURL;
+                                                    };
+                                                    reader.readAsDataURL(input.files[0]);
+                                                };
+                                            </script>
+                                        </div>
+                                        <span id="buoc2tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right"><b>3</b></div>
+                                    <div class="col-11">
+                                        <div class="col-12">
+                                            <input id="buoc3t" type="text" class="form-control" placeholder="Trộn bột và nước đến khi đặc lại">
+                                        </div>
+                                        <div class="col-12 mt-2">
+                                            <!-- Định nghĩa một input hidden -->
+                                            <input type="file" id="buoc3f" style="display: none;" onchange="previewImage3(event);"/>
+                                            <!-- Sử dụng hình ảnh làm nút -->
+                                            <img id="img3" src="../img/inputimg.jpg" alt="Upload" width="180" height="140" onclick="$('#buoc3f').click();" style="cursor: pointer; border-radius: 6px">
+                                            <script>
+                                                function previewImage3(event) {
+                                                    // Lấy URL của hình ảnh đã chọn
+                                                    let input = event.target;
+                                                    let reader = new FileReader();
+                                                    reader.onload = function(){
+                                                        let dataURL = reader.result;
+                                                        // Gán URL của hình ảnh cho thuộc tính src của hình ảnh bạn muốn hiển thị
+                                                        let imgElement = document.getElementById('img3');
+                                                        imgElement.src = dataURL;
+                                                    };
+                                                    reader.readAsDataURL(input.files[0]);
+                                                };
+                                            </script>
+                                        </div>
+                                        <span id="buoc3tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-1" style="line-height: 2.2; text-align: right"><b>4</b></div>
+                                    <div class="col-11">
+                                        <div class="col-12">
+                                            <input id="buoc4t" type="text" class="form-control" placeholder="Trộn bột và nước đến khi đặc lại">
+                                        </div>
+                                        <div class="col-12 mt-2">
+                                            <!-- Định nghĩa một input hidden -->
+                                            <input type="file" id="buoc4f" style="display: none;" onchange="previewImage4(event);"/>
+                                            <!-- Sử dụng hình ảnh làm nút -->
+                                            <img id="img4" src="../img/inputimg.jpg" alt="Upload" width="180" height="140" onclick="$('#buoc4f').click();" style="cursor: pointer; border-radius: 6px">
+                                            <script>
+                                                function previewImage4(event) {
+                                                    // Lấy URL của hình ảnh đã chọn
+                                                    let input = event.target;
+                                                    let reader = new FileReader();
+                                                    reader.onload = function(){
+                                                        let dataURL = reader.result;
+                                                        // Gán URL của hình ảnh cho thuộc tính src của hình ảnh bạn muốn hiển thị
+                                                        let imgElement = document.getElementById('img4');
+                                                        imgElement.src = dataURL;
+                                                    };
+                                                    reader.readAsDataURL(input.files[0]);
+                                                };
+                                            </script>
+                                        </div>
+                                        <span id="buoc4tb" class="ftb">&nbsp;</span>
+                                    </div>
+                                </div>
+
+
+                                <script>
+                                    $(document).ready(function()
+                                    {
+                                        var i= 1;
+
+                                        var tenmon= $("#tenmon");
+                                        var tenmontb= $("#tenmontb");
+                                        function kttenmon()
+                                        {
+                                            if(tenmon.val()=== '')
+                                            {
+                                                tenmontb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            tenmontb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        tenmon.blur(kttenmon);
+
+                                        var chiase= $("#chiase");
+                                        var chiasetb= $("#chiasetb");
+                                        function ktchiase()
+                                        {
+                                            if(chiase.val()=== '')
+                                            {
+                                                chiasetb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            chiasetb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        chiase.blur(ktchiase);
+
+                                        var khauphan= $("#khauphan");
+                                        var khauphantb= $("#khauphantb");
+                                        function ktkhauphan()
+                                        {
+                                            if(khauphan.val()=== '')
+                                            {
+                                                khauphantb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            khauphantb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        khauphan.blur(ktkhauphan);
+
+                                        var thoigian= $("#thoigian");
+                                        var thoigiantb= $("#thoigiantb");
+                                        function ktthoigian()
+                                        {
+                                            if(thoigian.val()=== '')
+                                            {
+                                                thoigiantb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            thoigiantb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        thoigian.blur(ktthoigian);
+
+                                        var nguyenlieu1= $("#nguyenlieu1");
+                                        var nguyenlieu1tb= $("#nguyenlieu1tb");
+                                        function ktnguyenlieu1()
+                                        {
+                                            if(nguyenlieu1.val()=== '')
+                                            {
+                                                nguyenlieu1tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu1tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu1.blur(ktnguyenlieu1);
+
+                                        var nguyenlieu2= $("#nguyenlieu2");
+                                        var nguyenlieu2tb= $("#nguyenlieu2tb");
+                                        function ktnguyenlieu2()
+                                        {
+                                            if(nguyenlieu2.val()=== '')
+                                            {
+                                                nguyenlieu2tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu2tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu2.blur(ktnguyenlieu2);
+
+                                        var nguyenlieu3= $("#nguyenlieu3");
+                                        var nguyenlieu3tb= $("#nguyenlieu3tb");
+                                        function ktnguyenlieu3()
+                                        {
+                                            if(nguyenlieu3.val()=== '')
+                                            {
+                                                nguyenlieu3tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu3tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu3.blur(ktnguyenlieu3);
+
+                                        var nguyenlieu4= $("#nguyenlieu4");
+                                        var nguyenlieu4tb= $("#nguyenlieu4tb");
+                                        function ktnguyenlieu4()
+                                        {
+                                            if(nguyenlieu4.val()=== '')
+                                            {
+                                                nguyenlieu4tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu4tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu4.blur(ktnguyenlieu4);
+
+                                        var nguyenlieu5= $("#nguyenlieu5");
+                                        var nguyenlieu5tb= $("#nguyenlieu5tb");
+                                        function ktnguyenlieu5()
+                                        {
+                                            if(nguyenlieu5.val()=== '')
+                                            {
+                                                nguyenlieu5tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu5tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu5.blur(ktnguyenlieu5);
+
+                                        var nguyenlieu6= $("#nguyenlieu6");
+                                        var nguyenlieu6tb= $("#nguyenlieu6tb");
+                                        function ktnguyenlieu6()
+                                        {
+                                            if(nguyenlieu6.val()=== '')
+                                            {
+                                                nguyenlieu6tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu6tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu6.blur(ktnguyenlieu6);
+
+                                        var nguyenlieu7= $("#nguyenlieu7");
+                                        var nguyenlieu7tb= $("#nguyenlieu7tb");
+                                        function ktnguyenlieu7()
+                                        {
+                                            if(nguyenlieu7.val()=== '')
+                                            {
+                                                nguyenlieu7tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu7tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu7.blur(ktnguyenlieu7);
+
+                                        var nguyenlieu8= $("#nguyenlieu8");
+                                        var nguyenlieu8tb= $("#nguyenlieu8tb");
+                                        function ktnguyenlieu8()
+                                        {
+                                            if(nguyenlieu8.val()=== '')
+                                            {
+                                                nguyenlieu8tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            nguyenlieu8tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        nguyenlieu8.blur(ktnguyenlieu8);
+
+                                        var buoc1t= $("#buoc1t");
+                                        var buoc1tb= $("#buoc1tb");
+                                        function ktbuoc1()
+                                        {
+                                            if(buoc1t.val()=== '')
+                                            {
+                                                buoc1tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            buoc1tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        buoc1t.blur(ktbuoc1);
+                                        
+                                        var buoc2t= $("#buoc2t");
+                                        var buoc2tb= $("#buoc2tb");
+                                        function ktbuoc2()
+                                        {
+                                            if(buoc2t.val()=== '')
+                                            {
+                                                buoc2tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            buoc2tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        buoc2t.blur(ktbuoc2);
+
+                                        var buoc3t= $("#buoc3t");
+                                        var buoc3tb= $("#buoc3tb");
+                                        function ktbuoc3()
+                                        {
+                                            if(buoc3t.val()=== '')
+                                            {
+                                                buoc3tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            buoc3tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        buoc3t.blur(ktbuoc3);
+
+                                        var buoc4t= $("#buoc4t");
+                                        var buoc4tb= $("#buoc4tb");
+                                        function ktbuoc4()
+                                        {
+                                            if(buoc4t.val()=== '')
+                                            {
+                                                buoc4tb.html("Đừng để trống mình!!!");
+                                                return false;
+                                            }
+                                            buoc4tb.html('&nbsp;');
+                                            return true;
+                                        }
+                                        buoc4t.blur(ktbuoc4);
+
+                                        $("#lensong").click(function()
+                                        {
+                                            if(!kttenmon() || !ktchiase() || !ktkhauphan() || !ktthoigian() || !ktnguyenlieu1() || !ktnguyenlieu2() || !ktnguyenlieu3() || !ktnguyenlieu4() || !ktnguyenlieu5() || !ktnguyenlieu6() || !ktnguyenlieu7() || !ktnguyenlieu8() || !ktbuoc1() || !ktbuoc2() || !ktbuoc3() || !ktbuoc4())
+                                            {
+                                                $("#tb").html("Hãy hoàn thành món ăn.");
+                                                return false;
+                                            }
+                                            $("#tb").html("Locks good!");
+                                            var them= '<tr><td>'+(i++)+'</td><td>'+tenmon.val()+'</td><td>'+khauphan.val()+'</td><td>'+thoigian.val()+'</td></tr>';
+                                            $("#nen1>table>tbody").append(them);
+                                            $("#mymodal").modal('hide');
+                                            return true;
+                                        });
+
+                                    });
+                                </script>
+                                
+                                
+                            </form>
+                        </div>
+
+                        <div class="modal-footer">
+                            <span id="tb" class="ftb"></span>
+                            <button id="lensong" type="button" class="btn btn-outline-success" style="width: 140px; height: 40px">Lên sóng</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+            </script>
+
+
+            <div>
+                <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+                <ul id="lk">
+                <li>
+                    <a href="https://www.facebook.com">
+                        <i class="fab fa-facebook-f icon"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    </li>
+                <li>
+                    <a href="https://www.linkedin.com/">
+                        <i class="fab fa-linkedin-in icon"></i></a>
+                    </a>
+                    
+                </li>
+                <li>
+                    <a href="https://www.google.com/">
+                        <i class="fab fa-google-plus-g icon"></i>
+                    </a> 
+                </li>
+                </ul>
+            </div>
+
+        </section>
+    </div>
+
+
+
+
+    <footer class="text-center fixed-bottom">
+        <div class="container">
+            <div class="row text-white">
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-facebook-f"></i> <span class="">FACEBOOK</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-x-twitter"></i> &nbsp; <span>TWITTER</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-google-plus-g"></i> <span>GOOGLE&nbsp;+</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-instagram"></i> <span>INSTAGRAM</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-pinterest"></i> <span>PINTEREST</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-tumblr"></i> &nbsp;&nbsp; <span>TUMBLR</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-youtube"></i> <span>YOU&nbsp;TUBE</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-solid fa-envelope"></i> <span>EMAIL</span></a></div>
+                <div class="col"><a class="nav-link fs-6 danhmuc" href=""><i class="fa-brands fa-snapchat"></i> <span>SNAPCHAT</span></a></div>
+                <hr style="color: rgb(226, 215, 215);  margin-top: 30px">
+            </div>
+            <div class="row mt-3" >
+                <div class="col-3"></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="../HTML/Trang Chủ.html">Home</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="../HTML/log.html">About me</a></div>
+                <div class="col"><a style="color: rgb(188, 181, 181)" class="nav-link danhmuc" href="../HTML/contact.html">Contact</a></div>
+                <div class="col-3"></div>
+                <p style="font-size: 12px; margin-top: 30px; font-family: cursive; color: rgb(188, 181, 181)">@2024 – OS KITCHEN. All Right Reserved. Designed and Developed by Đỗ kiều oanh & Cao Hoài Sang.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
